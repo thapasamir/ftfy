@@ -10,6 +10,7 @@ args = parser.parse_args()
 sys.path.insert(0, str(Path(args.upstream).resolve()))
 
 from ftfy import chardata  # noqa: E402
+from ftfy import badness  # noqa: E402
 from ftfy.bad_codecs import sloppy  # noqa: E402
 
 out = Path(__file__).resolve().parent.parent / "internal" / "chardata"
@@ -90,5 +91,44 @@ for key, go in names.items():
     body += f"\t{go} = {q(chardata.UTF8_CLUES[key])}\n"
 body += ")\n"
 write("tables_clues.go", body)
+
+
+def to_re2(pattern):
+    res = []
+    in_class = False
+    i = 0
+    while i < len(pattern):
+        ch = pattern[i]
+        if ch == "\\":
+            nxt = pattern[i + 1]
+            if nxt == "s" and not in_class:
+                res.append("[\\t-\\r\\x1c-\\x20\\x{85}\\x{a0}\\x{1680}\\x{2000}-\\x{200a}\\x{2028}\\x{2029}\\x{202f}\\x{205f}\\x{3000}]")
+            elif nxt == "w" and not in_class:
+                res.append("[\\p{L}\\p{N}_]")
+            else:
+                res.append(ch + nxt)
+            i += 2
+            continue
+        if in_class:
+            if ch == "]":
+                in_class = False
+            res.append(f"\\x{{{ord(ch):x}}}" if ord(ch) > 0x7F else ch)
+        elif ch == "[":
+            in_class = True
+            res.append(ch)
+        elif ch == "#":
+            while i < len(pattern) and pattern[i] != "\n":
+                i += 1
+            continue
+        elif ch.isspace():
+            pass
+        else:
+            res.append(f"\\x{{{ord(ch):x}}}" if ord(ch) > 0x7F else ch)
+        i += 1
+    return "".join(res)
+
+
+write("tables_badness.go", "const BadnessPattern = `" + to_re2(badness.BADNESS_RE.pattern) + "`\n")
+
 subprocess.run(["gofmt", "-w", str(out)], check=True)
 print("ok", file=sys.stderr)
