@@ -79,6 +79,19 @@ body += "".join(f"\t{q(k)}: {q(v)},\n" for k, v in sorted(chardata.HTML_ENTITIES
 body += "}\n"
 write("tables_html.go", body)
 
+def expand_class(spec):
+    chars = set()
+    i = 0
+    while i < len(spec):
+        if i + 2 < len(spec) and spec[i + 1] == "-":
+            chars.update(chr(c) for c in range(ord(spec[i]), ord(spec[i + 2]) + 1))
+            i += 3
+        else:
+            chars.add(spec[i])
+            i += 1
+    return "".join(sorted(chars))
+
+
 body = "const (\n"
 names = {
     "utf8_first_of_2": "Utf8FirstOf2",
@@ -88,7 +101,7 @@ names = {
     "utf8_continuation_strict": "Utf8ContinuationStrict",
 }
 for key, go in names.items():
-    body += f"\t{go} = {q(chardata.UTF8_CLUES[key])}\n"
+    body += f"\t{go} = {q(expand_class(chardata.UTF8_CLUES[key]))}\n"
 body += ")\n"
 write("tables_clues.go", body)
 
