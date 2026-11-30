@@ -163,8 +163,6 @@ make generate FTFY_UPSTREAM=/path/to/python-ftfy
 make reference FTFY_UPSTREAM=/path/to/python-ftfy
 ```
 
-The original project plan is in [docs/scope.md](docs/scope.md).
-
 ## License
 
 Apache 2.0, see [LICENSE](LICENSE). Based on [ftfy](https://github.com/rspeer/python-ftfy) by Robyn Speer, see [NOTICE](NOTICE).
