@@ -1,6 +1,7 @@
 package codecs
 
 import (
+	"errors"
 	"fmt"
 	"strings"
 
@@ -8,9 +9,10 @@ import (
 )
 
 type Charmap struct {
-	name   string
-	decode *[256]rune
-	encode map[rune]byte
+	name    string
+	decode  *[256]rune
+	encode  map[rune]byte
+	invalid [256]bool
 }
 
 var registry = buildRegistry()
@@ -24,7 +26,23 @@ func buildRegistry() map[string]*Charmap {
 		}
 		reg[name] = &Charmap{name: name, decode: table, encode: enc}
 	}
+	reg["windows-1252"] = strictWindows1252(reg["sloppy-windows-1252"])
 	return reg
+}
+
+func strictWindows1252(sloppy *Charmap) *Charmap {
+	table := *sloppy.decode
+	table[0x1a] = 0x1a
+	cm := &Charmap{name: "windows-1252", decode: &table, encode: make(map[rune]byte, 256)}
+	for _, b := range []byte{0x81, 0x8d, 0x8f, 0x90, 0x9d} {
+		cm.invalid[b] = true
+	}
+	for b := 0; b < 256; b++ {
+		if !cm.invalid[b] {
+			cm.encode[table[b]] = byte(b)
+		}
+	}
+	return cm
 }
 
 func Lookup(name string) (*Charmap, bool) {
@@ -55,6 +73,20 @@ func (c *Charmap) Decode(b []byte) string {
 		sb.WriteRune(c.decode[x])
 	}
 	return sb.String()
+}
+
+var ErrUndefinedByte = errors.New("byte is not defined in this encoding")
+
+func (c *Charmap) DecodeStrict(b []byte) (string, error) {
+	var sb strings.Builder
+	sb.Grow(len(b))
+	for i, x := range b {
+		if c.invalid[x] {
+			return "", fmt.Errorf("%s: 0x%02x at byte %d: %w", c.name, x, i, ErrUndefinedByte)
+		}
+		sb.WriteRune(c.decode[x])
+	}
+	return sb.String(), nil
 }
 
 func (c *Charmap) Encode(s string) ([]byte, error) {
