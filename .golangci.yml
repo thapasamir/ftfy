@@ -9,6 +9,12 @@ linters:
     - misspell
     - unconvert
     - errorlint
+  exclusions:
+    rules:
+      - path: ^internal/
+        linters:
+          - revive
+        text: exported
 formatters:
   enable:
     - gofmt

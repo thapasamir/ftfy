@@ -1,3 +1,4 @@
+// Command ftfy fixes broken Unicode text in a file or standard input.
 package main
 
 import (
@@ -40,12 +41,12 @@ func main() {
 	}
 }
 
-func run(args []string, stdin io.Reader, stdout, stderr io.Writer) error {
+func run(args []string, stdin io.Reader, stdout, stderr io.Writer) (err error) {
 	var opt options
 	fs := flag.NewFlagSet("ftfy", flag.ContinueOnError)
 	fs.SetOutput(stderr)
 	fs.Usage = func() {
-		fmt.Fprint(stderr, usage)
+		_, _ = fmt.Fprint(stderr, usage)
 		fs.PrintDefaults()
 	}
 	fs.StringVar(&opt.output, "o", "", "write output to `file` instead of stdout")
@@ -83,7 +84,7 @@ func run(args []string, stdin io.Reader, stdout, stderr io.Writer) error {
 		if err != nil {
 			return err
 		}
-		defer f.Close()
+		defer func() { _ = f.Close() }()
 		in = f
 	}
 
@@ -101,7 +102,11 @@ func run(args []string, stdin io.Reader, stdout, stderr io.Writer) error {
 		if err != nil {
 			return err
 		}
-		defer f.Close()
+		defer func() {
+			if cerr := f.Close(); cerr != nil && err == nil {
+				err = cerr
+			}
+		}()
 		out = f
 	}
 
@@ -142,7 +147,7 @@ func explain(in io.Reader, out io.Writer, cfg ftfy.Config) error {
 				for i, s := range plan {
 					steps[i] = s.String()
 				}
-				fmt.Fprintf(bw, "line %d: %s\n", n, strings.Join(steps, ", "))
+				_, _ = fmt.Fprintf(bw, "line %d: %s\n", n, strings.Join(steps, ", "))
 			}
 		}
 		if err == io.EOF {
