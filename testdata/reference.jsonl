@@ -1,0 +1,17 @@
+{"src": "clean.txt", "in": "hello world", "out": "hello world", "plan": []}
+{"src": "clean.txt", "in": "café", "out": "café", "plan": []}
+{"src": "clean.txt", "in": "Привет мир", "out": "Привет мир", "plan": []}
+{"src": "clean.txt", "in": "Γειά σου", "out": "Γειά σου", "plan": []}
+{"src": "clean.txt", "in": "こんにちは", "out": "こんにちは", "plan": []}
+{"src": "clean.txt", "in": "naïve résumé", "out": "naïve résumé", "plan": []}
+{"src": "clean.txt", "in": "“curly quotes”", "out": "\"curly quotes\"", "plan": [["apply", "uncurl_quotes"]]}
+{"src": "clean.txt", "in": "emoji 😀 ok", "out": "emoji 😀 ok", "plan": []}
+{"src": "mojibake.txt", "in": "donâ€™t", "out": "don't", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"], ["apply", "uncurl_quotes"]]}
+{"src": "mojibake.txt", "in": "cafÃ©", "out": "café", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"src": "mojibake.txt", "in": "sÃ³", "out": "só", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"src": "mojibake.txt", "in": "âœ” No problems", "out": "✔ No problems", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"src": "mojibake.txt", "in": "â€œquotesâ€", "out": "\"quotesâ€", "plan": [["apply", "decode_inconsistent_utf8"], ["apply", "uncurl_quotes"]]}
+{"src": "mojibake.txt", "in": "Ã¡rbol", "out": "árbol", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"src": "mojibake.txt", "in": "Ãºltimo", "out": "último", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"src": "mojibake.txt", "in": "LOUD NOISES", "out": "LOUD NOISES", "plan": []}
+{"src": "mojibake.txt", "in": "&lt;3", "out": "<3", "plan": [["apply", "unescape_html"]]}
