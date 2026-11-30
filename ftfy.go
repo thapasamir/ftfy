@@ -1,15 +1,10 @@
 package ftfy
 
-import "errors"
+import "github.com/samirthapa/ftfy-go/internal/mojibake"
 
-type Step struct {
-	Action string
-	Param  string
-}
+type Step = mojibake.Step
 
-type Plan []Step
-
-var ErrNotImplemented = errors.New("ftfy: not implemented")
+type Plan = mojibake.Plan
 
 func FixText(s string) string {
 	return FixTextWith(s, DefaultConfig())
@@ -25,19 +20,15 @@ func FixAndExplain(s string) (string, Plan) {
 }
 
 func FixEncoding(s string) string {
-	fixed, _ := FixEncodingAndExplain(s)
-	return fixed
+	return mojibake.FixEncoding(s, mojibake.DefaultOptions())
 }
 
 func FixEncodingAndExplain(s string) (string, Plan) {
-	return s, nil
+	return mojibake.FixEncodingAndExplain(s, mojibake.DefaultOptions())
 }
 
 func ApplyPlan(s string, plan Plan) (string, error) {
-	if len(plan) == 0 {
-		return s, nil
-	}
-	return "", ErrNotImplemented
+	return mojibake.ApplyPlan(s, plan)
 }
 
 func fixAndExplain(s string, cfg Config) (string, Plan) {
