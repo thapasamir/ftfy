@@ -118,3 +118,28 @@ func TestBadArguments(t *testing.T) {
 		}
 	}
 }
+
+func TestUpstreamFaceFile(t *testing.T) {
+	const face = "../../testdata/upstream/face.txt"
+	const want = "┒(⌣˛⌣)┎\n"
+
+	got, err := runCLI(t, "", face)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if got != want {
+		t.Errorf("default: got %q, want %q", got, want)
+	}
+
+	got, err = runCLI(t, "", "-e", "sloppy-windows-1252", face)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if got != want {
+		t.Errorf("sloppy-windows-1252: got %q, want %q", got, want)
+	}
+
+	if _, err := runCLI(t, "", "-e", "windows-1252", face); err == nil {
+		t.Error("strict windows-1252 should fail on byte 0x9d")
+	}
+}
