@@ -1,9 +1,11 @@
 package ftfy
 
+import "github.com/samirthapa/ftfy-go/internal/badness"
+
 func Badness(s string) int {
-	return 0
+	return badness.Count(s)
 }
 
 func IsBad(s string) bool {
-	return Badness(s) > 0
+	return badness.IsBad(s)
 }
