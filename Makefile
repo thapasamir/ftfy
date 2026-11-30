@@ -24,6 +24,8 @@ generate:
 
 reference:
 	.venv/bin/python scripts/gen_reference.py
+	@test -n "$(FTFY_UPSTREAM)" || { echo "set FTFY_UPSTREAM to a python-ftfy checkout"; exit 1; }
+	.venv/bin/python scripts/gen_fixer_reference.py --upstream $(FTFY_UPSTREAM)
 
 parity:
 	FTFY_PARITY=1 go test -run TestParity .
