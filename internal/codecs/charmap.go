@@ -1,5 +1,3 @@
-// Derived from ftfy/bad_codecs/sloppy.py in ftfy 6.3.1 (Apache-2.0).
-
 package codecs
 
 import (

@@ -1,5 +1,3 @@
-// Derived from ftfy/fixes.py and ftfy/chardata.py in ftfy 6.3.1 (Apache-2.0).
-
 package bytefix
 
 import "bytes"

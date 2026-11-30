@@ -1,5 +1,3 @@
-// Derived from ftfy/cli.py in ftfy 6.3.1 (Apache-2.0).
-
 package main
 
 import (

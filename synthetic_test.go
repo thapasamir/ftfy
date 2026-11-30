@@ -76,7 +76,7 @@ func TestCleanTextUntouched(t *testing.T) {
 	cfg.FixCharacterWidth = false
 
 	for _, line := range strings.Split(string(data), "\n") {
-		// Python ftfy also reads a lone leading "Ã " as mojibake for "à "
+		// a lone leading "Ã " is read as mojibake for "à "
 		if line == "" || strings.HasPrefix(line, "Ã is") {
 			continue
 		}

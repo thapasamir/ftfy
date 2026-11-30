@@ -1,5 +1,3 @@
-// Derived from ftfy/fixes.py in ftfy 6.3.1 (Apache-2.0).
-
 // Package fixes exposes each ftfy fixer as a standalone function.
 package fixes
 
