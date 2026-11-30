@@ -141,6 +141,127 @@ def to_re2(pattern):
     return "".join(res)
 
 
+
+
+def parse_badness(pattern):
+    alts = [{"anchor": False, "elems": []}]
+    classes = {}
+
+    def class_id(ranges):
+        key = tuple(ranges)
+        if key not in classes:
+            classes[key] = len(classes)
+        return classes[key]
+
+    def merge(cps):
+        cps = sorted(set(cps))
+        out = []
+        for cp in cps:
+            if out and out[-1][1] == cp - 1:
+                out[-1][1] = cp
+            else:
+                out.append([cp, cp])
+        return out
+
+    def flatten(ranges):
+        return [x for pair in ranges for x in pair]
+
+    def complement(ranges):
+        out, prev = [], 0
+        for lo, hi in ranges:
+            if lo > prev:
+                out.append([prev, lo - 1])
+            prev = hi + 1
+        if prev <= 0x10FFFF:
+            out.append([prev, 0x10FFFF])
+        return out
+
+    def from_regex(rx):
+        import re
+
+        cps = [i for i in range(0x110000) if not 0xD800 <= i <= 0xDFFF and re.match(rx, chr(i))]
+        return merge(cps)
+
+    space = flatten(from_regex(r"\s"))
+    word = flatten(from_regex(r"\w"))
+
+    i = 0
+    n = len(pattern)
+    while i < n:
+        ch = pattern[i]
+        if ch.isspace():
+            i += 1
+        elif ch == "#":
+            while i < n and pattern[i] != "\n":
+                i += 1
+        elif ch == "|":
+            alts.append({"anchor": False, "elems": []})
+            i += 1
+        elif ch == "^":
+            assert not alts[-1]["elems"]
+            alts[-1]["anchor"] = True
+            i += 1
+        elif ch == "?":
+            alts[-1]["elems"][-1]["optional"] = True
+            i += 1
+        elif ch == ".":
+            alts[-1]["elems"].append({"class": class_id(flatten(complement([[10, 10]]))), "optional": False})
+            i += 1
+        elif ch == "\\":
+            nxt = pattern[i + 1]
+            assert nxt in "sw", pattern[i : i + 4]
+            alts[-1]["elems"].append({"class": class_id(space if nxt == "s" else word), "optional": False})
+            i += 2
+        elif ch == "[":
+            i += 1
+            neg = pattern[i] == "^"
+            if neg:
+                i += 1
+            cps = []
+            while pattern[i] != "]":
+                def read():
+                    nonlocal i
+                    if pattern[i] == "\\":
+                        assert pattern[i + 1] == "x"
+                        v = int(pattern[i + 2 : i + 4], 16)
+                        i += 4
+                        return v
+                    v = ord(pattern[i])
+                    i += 1
+                    return v
+
+                lo = read()
+                if pattern[i] == "-" and pattern[i + 1] != "]":
+                    i += 1
+                    hi = read()
+                    cps.extend(range(lo, hi + 1))
+                else:
+                    cps.append(lo)
+            i += 1
+            ranges = merge(cps)
+            if neg:
+                ranges = complement(ranges)
+            alts[-1]["elems"].append({"class": class_id(flatten(ranges)), "optional": False})
+        else:
+            assert ch not in "()*+{}$", ch
+            alts[-1]["elems"].append({"class": class_id([ord(ch), ord(ch)]), "optional": False})
+            i += 1
+    return alts, [list(k) for k, _ in sorted(classes.items(), key=lambda kv: kv[1])]
+
+
+alts, class_list = parse_badness(badness.BADNESS_RE.pattern)
+body = "type BadnessElem struct {\n\tClass    int\n\tOptional bool\n}\n\n"
+body += "type BadnessAlt struct {\n\tAnchorStart bool\n\tElems       []BadnessElem\n}\n\n"
+body += "var BadnessClasses = [][]rune{\n"
+for ranges in class_list:
+    body += "\t{" + ", ".join(f"0x{x:x}" for x in ranges) + "},\n"
+body += "}\n\nvar BadnessAlts = []BadnessAlt{\n"
+for alt in alts:
+    elems = ", ".join(f"{{Class: {e['class']}, Optional: {str(e['optional']).lower()}}}" for e in alt["elems"])
+    body += f"\t{{AnchorStart: {str(alt['anchor']).lower()}, Elems: []BadnessElem{{{elems}}}}},\n"
+body += "}\n"
+write("tables_badness_alts.go", body)
+
 write("tables_badness.go", "const BadnessPattern = `" + to_re2(badness.BADNESS_RE.pattern) + "`\n")
 
 subprocess.run(["gofmt", "-w", str(out)], check=True)
