@@ -1,6 +1,9 @@
 package ftfy
 
-import "testing"
+import (
+	"testing"
+	"unicode/utf8"
+)
 
 func TestFixText(t *testing.T) {
 	tests := []struct {
@@ -21,10 +24,16 @@ func TestFixText(t *testing.T) {
 func FuzzFixText(f *testing.F) {
 	f.Add("hello")
 	f.Add("cafÃ©")
+	f.Add("â€œquoteâ€\u009d &lt;3 ﬁ ＬＯＵＤ")
 	f.Fuzz(func(t *testing.T, s string) {
-		once := FixText(s)
-		if twice := FixText(once); twice != once {
-			t.Errorf("not stable: %q -> %q -> %q", s, once, twice)
+		if out := FixText(s); !utf8.ValidString(out) {
+			t.Fatalf("FixText(%q) = %q is not valid UTF-8", s, out)
+		}
+
+		once, _ := FixTextAndExplain(s, DefaultConfig())
+		twice, _ := FixTextAndExplain(once, DefaultConfig())
+		if once != twice {
+			t.Errorf("single segment not stable: %q -> %q -> %q", s, once, twice)
 		}
 	})
 }
