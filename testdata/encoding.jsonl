@@ -1,0 +1,288 @@
+{"in": "\u00c4\u0152e\u00c5\u00a1tina", "out": "\u010ce\u0161tina", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "\u010ce\u0161tina", "out": "\u010ce\u0161tina", "plan": []}
+{"in": "G\u00c3\u00a0idhlig", "out": "G\u00e0idhlig", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "G\u00e0idhlig", "out": "G\u00e0idhlig", "plan": []}
+{"in": "Lietuvi\u00c5\u00b3", "out": "Lietuvi\u0173", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "Lietuvi\u0173", "out": "Lietuvi\u0173", "plan": []}
+{"in": "Sloven\u00c4\ufffdina", "out": "Sloven\ufffdina", "plan": [["encode", "sloppy-windows-1252"], ["transcode", "replace_lossy_sequences"], ["decode", "utf-8"]]}
+{"in": "Sloven\ufffdina", "out": "Sloven\ufffdina", "plan": []}
+{"in": "Ti\u00e1\u00ba\u00bfng Vi\u00e1\u00bb\u2021t", "out": "Ti\u1ebfng Vi\u1ec7t", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "Ti\u1ebfng Vi\u1ec7t", "out": "Ti\u1ebfng Vi\u1ec7t", "plan": []}
+{"in": "\u00ce\u2022\u00ce\u00bb\u00ce\u00bb\u00ce\u00b7\u00ce\u00bd\u00ce\u00b9\u00ce\u00ba\u00ce\u00ac", "out": "\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac", "out": "\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac", "plan": []}
+{"in": "\u00d0\u00b1\u00d1\u0160\u00d0\u00bb\u00d0\u00b3\u00d0\u00b0\u00d1\u20ac\u00d1\ufffd\u00d0\u00ba\u00d0\u00b8 \u00d0\u00b5\u00d0\u00b7\u00d0\u00b8\u00d0\u00ba", "out": "\u0431\u044a\u043b\u0433\u0430\u0440\ufffd\u043a\u0438 \u0435\u0437\u0438\u043a", "plan": [["encode", "sloppy-windows-1252"], ["transcode", "replace_lossy_sequences"], ["decode", "utf-8"]]}
+{"in": "\u0431\u044a\u043b\u0433\u0430\u0440\ufffd\u043a\u0438 \u0435\u0437\u0438\u043a", "out": "\u0431\u044a\u043b\u0433\u0430\u0440\ufffd\u043a\u0438 \u0435\u0437\u0438\u043a", "plan": []}
+{"in": "\u00d0 \u00d1\u0192\u00d1\ufffd\u00d1\ufffd\u00d0\u00ba\u00d0\u00b8\u00d0\u00b9", "out": "\u0420\u0443\ufffd\ufffd\u043a\u0438\u0439", "plan": [["encode", "sloppy-windows-1252"], ["transcode", "restore_byte_a0"], ["transcode", "replace_lossy_sequences"], ["decode", "utf-8"]]}
+{"in": "\u0420\u0443\ufffd\ufffd\u043a\u0438\u0439", "out": "\u0420\u0443\ufffd\ufffd\u043a\u0438\u0439", "plan": []}
+{"in": "C\u00d1\u20ac\u00d0\u00bf\u00d1\ufffd\u00d0\u00ba\u00d0\u00b8 [\u00d1\u203a\u00d0\u00b8\u00d1\u20ac\u00d0\u00b8\u00d0\u00bb\u00d0\u00b8\u00d1\u2020\u00d0\u00be\u00d0\u00bc]", "out": "C\u0440\u043f\ufffd\u043a\u0438 [\u045b\u0438\u0440\u0438\u043b\u0438\u0446\u043e\u043c]", "plan": [["encode", "sloppy-windows-1252"], ["transcode", "replace_lossy_sequences"], ["decode", "utf-8"]]}
+{"in": "C\u0440\u043f\ufffd\u043a\u0438 [\u045b\u0438\u0440\u0438\u043b\u0438\u0446\u043e\u043c]", "out": "C\u0440\u043f\ufffd\u043a\u0438 [\u045b\u0438\u0440\u0438\u043b\u0438\u0446\u043e\u043c]", "plan": []}
+{"in": "\u00d7\u00a2\u00d7\u2018\u00d7\u00a8\u00d7\u2122\u00d7\u00aa", "out": "\u05e2\u05d1\u05e8\u05d9\u05ea", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "\u05e2\u05d1\u05e8\u05d9\u05ea", "out": "\u05e2\u05d1\u05e8\u05d9\u05ea", "plan": []}
+{"in": "\u00e0\u00a4\u00b9\u00e0\u00a4\u00bf\u00e0\u00a4\u00a8\u00e0\u00a5\ufffd\u00e0\u00a4\u00a6\u00e0\u00a5\u20ac", "out": "\u0939\u093f\u0928\ufffd\u0926\u0940", "plan": [["encode", "sloppy-windows-1252"], ["transcode", "replace_lossy_sequences"], ["decode", "utf-8"]]}
+{"in": "\u0939\u093f\u0928\ufffd\u0926\u0940", "out": "\u0939\u093f\u0928\ufffd\u0926\u0940", "plan": []}
+{"in": "\u00e0\u00ae\u00a4\u00e0\u00ae\u00ae\u00e0\u00ae\u00bf\u00e0\u00ae\u00b4\u00e0\u00af\ufffd", "out": "\u0ba4\u0bae\u0bbf\u0bb4\ufffd", "plan": [["encode", "sloppy-windows-1252"], ["transcode", "replace_lossy_sequences"], ["decode", "utf-8"]]}
+{"in": "\u0ba4\u0bae\u0bbf\u0bb4\ufffd", "out": "\u0ba4\u0bae\u0bbf\u0bb4\ufffd", "plan": []}
+{"in": "\u00e0\u00b8 \u00e0\u00b8\u00b2\u00e0\u00b8\u00a9\u00e0\u00b8\u00b2\u00e0\u00b9\u201e\u00e0\u00b8\u2014\u00e0\u00b8\u00a2", "out": "\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22", "plan": [["encode", "sloppy-windows-1252"], ["transcode", "restore_byte_a0"], ["decode", "utf-8"]]}
+{"in": "\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22", "out": "\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22", "plan": []}
+{"in": "\u00e7\u00ae\u20ac\u00e4\u00bd\u201c\u00e4\u00b8\u00ad\u00e6\u2013\u2021", "out": "\u7b80\u4f53\u4e2d\u6587", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "\u7b80\u4f53\u4e2d\u6587", "out": "\u7b80\u4f53\u4e2d\u6587", "plan": []}
+{"in": "\u00e6\u00ad\u00a3\u00e9\u00ab\u201d\u00e4\u00b8\u00ad\u00e6\u2013\u2021", "out": "\u6b63\u9ad4\u4e2d\u6587", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "\u6b63\u9ad4\u4e2d\u6587", "out": "\u6b63\u9ad4\u4e2d\u6587", "plan": []}
+{"in": "\u00e6\u2014\u00a5\u00e6\u0153\u00ac\u00e8\u00aa\u017e", "out": "\u65e5\u672c\u8a9e", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "\u65e5\u672c\u8a9e", "out": "\u65e5\u672c\u8a9e", "plan": []}
+{"in": "\u00ed\u2022\u0153\u00ea\u00b5\u00ad\u00ec\u2013\u00b4", "out": "\ud55c\uad6d\uc5b4", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8-variants"]]}
+{"in": "\ud55c\uad6d\uc5b4", "out": "\ud55c\uad6d\uc5b4", "plan": []}
+{"in": "\u2500\u00eee\u253c\u00edtina", "out": "\u010ce\u0161tina", "plan": [["encode", "cp437"], ["decode", "utf-8"]]}
+{"in": "Ti\u00df\u2551\u2510ng Vi\u00df\u2557\u00e7t", "out": "Ti\u1ebfng Vi\u1ec7t", "plan": [["encode", "cp437"], ["decode", "utf-8"]]}
+{"in": "He's Justin\u00e2\u009d\u00a4", "out": "He's Justin\u2764", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "He's Justin\u2764", "out": "He's Justin\u2764", "plan": []}
+{"in": "Le Schtroumpf Docteur conseille g\u221a\u00a2teaux et baies schtroumpfantes pour un r\u221a\u00a9gime \u221a\u00a9quilibr\u221a\u00a9.", "out": "Le Schtroumpf Docteur conseille g\u00e2teaux et baies schtroumpfantes pour un r\u00e9gime \u00e9quilibr\u00e9.", "plan": [["encode", "macroman"], ["decode", "utf-8"]]}
+{"in": "Le Schtroumpf Docteur conseille g\u00e2teaux et baies schtroumpfantes pour un r\u00e9gime \u00e9quilibr\u00e9.", "out": "Le Schtroumpf Docteur conseille g\u00e2teaux et baies schtroumpfantes pour un r\u00e9gime \u00e9quilibr\u00e9.", "plan": []}
+{"in": "\u00e2\u0153\u201d No problems", "out": "\u2714 No problems", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "\u2714 No problems", "out": "\u2714 No problems", "plan": []}
+{"in": "\u0420\u0491\u0420\u0455\u0421\u0402\u0420\u0455\u0420\u0456\u0420\u00b5 \u0420\u0098\u0420\u00b7-\u0420\u0457\u0420\u0455\u0420\u0491 #\u0421\u201e\u0421\u0453\u0421\u201a\u0420\u00b1\u0420\u0455\u0420\u00bb", "out": "\u0434\u043e\u0440\u043e\u0433\u0435 \u0418\u0437-\u043f\u043e\u0434 #\u0444\u0443\u0442\u0431\u043e\u043b", "plan": [["encode", "sloppy-windows-1251"], ["decode", "utf-8"]]}
+{"in": "\u0434\u043e\u0440\u043e\u0433\u0435 \u0418\u0437-\u043f\u043e\u0434 #\u0444\u0443\u0442\u0431\u043e\u043b", "out": "\u0434\u043e\u0440\u043e\u0433\u0435 \u0418\u0437-\u043f\u043e\u0434 #\u0444\u0443\u0442\u0431\u043e\u043b", "plan": []}
+{"in": "\u0084Handwerk bringt dich \u00fcberall hin\u0093: Von der YOU bis nach Monaco", "out": "\u201eHandwerk bringt dich \u00fcberall hin\u201c: Von der YOU bis nach Monaco", "plan": [["encode", "latin-1"], ["decode", "windows-1252"]]}
+{"in": "\"Handwerk bringt dich \u00fcberall hin\": Von der YOU bis nach Monaco", "out": "\"Handwerk bringt dich \u00fcberall hin\": Von der YOU bis nach Monaco", "plan": []}
+{"in": "Some comments may be republished on the website or in the newspaper \u00ef\u00bf\u00bd email addresses will not be published.", "out": "Some comments may be republished on the website or in the newspaper \ufffd email addresses will not be published.", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "Some comments may be republished on the website or in the newspaper \ufffd email addresses will not be published.", "out": "Some comments may be republished on the website or in the newspaper \ufffd email addresses will not be published.", "plan": []}
+{"in": "Hi guys \u00ed\u00a0\u00bd\u00ed\u00b8\u008d", "out": "Hi guys \ud83d\ude0d", "plan": [["encode", "latin-1"], ["decode", "utf-8-variants"]]}
+{"in": "Hi guys \ud83d\ude0d", "out": "Hi guys \ud83d\ude0d", "plan": []}
+{"in": "hihi RT username: \u00e2\u0098\u00ba\u00ed\u00a0\u00bd\u00ed\u00b8\u0098", "out": "hihi RT username: \u263a\ud83d\ude18", "plan": [["encode", "latin-1"], ["decode", "utf-8-variants"]]}
+{"in": "hihi RT username: \u263a\ud83d\ude18", "out": "hihi RT username: \u263a\ud83d\ude18", "plan": []}
+{"in": "Beta Haber: H\u00c4\u00b1rs\u00c4\u00b1z\u00c4\u00b1 B\u00c3\u00bcy\u00c3\u00bc Korkuttu", "out": "Beta Haber: H\u0131rs\u0131z\u0131 B\u00fcy\u00fc Korkuttu", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "Beta Haber: H\u0131rs\u0131z\u0131 B\u00fcy\u00fc Korkuttu", "out": "Beta Haber: H\u0131rs\u0131z\u0131 B\u00fcy\u00fc Korkuttu", "plan": []}
+{"in": "\u00c4\u00b0stanbul", "out": "\u0130stanbul", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "\u0130stanbul", "out": "\u0130stanbul", "plan": []}
+{"in": "RUF MICH ZUR\u00c3\u0153CK", "out": "RUF MICH ZUR\u00dcCK", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "RUF MICH ZUR\u00dcCK", "out": "RUF MICH ZUR\u00dcCK", "plan": []}
+{"in": "R\u00c4\u00abga", "out": "R\u012bga", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "R\u012bga", "out": "R\u012bga", "plan": []}
+{"in": "\u0420\u00a0\u0421\u2014\u0420\u040e\u0420\u201a\u0420\u00a0\u0421\u2018\u0420\u040e\u0420\u040f\u0420\u040e\u0432\u0402\u0459\u0420\u00a0\u0420\u2026\u0420\u00a0\u0421\u2022\u0420\u040e\u0420\u0453\u0420\u040e\u0432\u0402\u0459\u0420\u00a0\u0421\u2018. \u0420\u0406\u0421\u045a\u0412\u00a4", "out": "\u043f\u0440\u0438\u044f\u0442\u043d\u043e\u0441\u0442\u0438. \u2764", "plan": [["encode", "sloppy-windows-1251"], ["decode", "utf-8"], ["encode", "sloppy-windows-1251"], ["decode", "utf-8"]]}
+{"in": "\u043f\u0440\u0438\u044f\u0442\u043d\u043e\u0441\u0442\u0438. \u2764", "out": "\u043f\u0440\u0438\u044f\u0442\u043d\u043e\u0441\u0442\u0438. \u2764", "plan": []}
+{"in": "Kayanya laptopku error deh, soalnya tiap mau ngetik deket-deket kamu font yg keluar selalu Times New \u00c3\u00a2\u00e2\u201a\u00ac\u00c5\u201c Romance\u00c3\u00a2\u00e2\u201a\u00ac\u00c2\u009d.", "out": "Kayanya laptopku error deh, soalnya tiap mau ngetik deket-deket kamu font yg keluar selalu Times New \u201c Romance\u201d.", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"], ["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "Kayanya laptopku error deh, soalnya tiap mau ngetik deket-deket kamu font yg keluar selalu Times New \" Romance\".", "out": "Kayanya laptopku error deh, soalnya tiap mau ngetik deket-deket kamu font yg keluar selalu Times New \" Romance\".", "plan": []}
+{"in": "Iggy Pop (n\u00c3\u0192\u00c2\u00a9 Jim Osterberg)", "out": "Iggy Pop (n\u00e9 Jim Osterberg)", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"], ["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "Iggy Pop (n\u00e9 Jim Osterberg)", "out": "Iggy Pop (n\u00e9 Jim Osterberg)", "plan": []}
+{"in": "Direzione Pd, ok \u00e2\u0080\u009csenza modifiche\u0094 all'Italicum.", "out": "Direzione Pd, ok \u201csenza modifiche\u201d all'Italicum.", "plan": [["apply", "decode_inconsistent_utf8"], ["transcode", "fix_c1_controls"]]}
+{"in": "Direzione Pd, ok \"senza modifiche\" all'Italicum.", "out": "Direzione Pd, ok \"senza modifiche\" all'Italicum.", "plan": []}
+{"in": "selamat berpuasa sob (\u00c3\u00a0\u00c2\u00b8\u00e2\u20ac\u00a1'\u00c3\u0152\u00e2\u201a\u00ac\u00c3\u00a2\u00c5\u2019\u00c2\u00a3'\u00c3\u0152\u00c2\u0081)\u00c3\u00a0\u00c2\u00b8\u00e2\u20ac\u00a1", "out": "selamat berpuasa sob (\u0e07'\u0300\u2323'\u0301)\u0e07", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"], ["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "selamat berpuasa sob (\u0e07'\u0300\u2323'\u0301)\u0e07", "out": "selamat berpuasa sob (\u0e07'\u0300\u2323'\u0301)\u0e07", "plan": []}
+{"in": "The Mona Lisa doesn\u00c3\u0192\u00c2\u00a2\u00c3\u00a2\u00e2\u20ac\u0161\u00c2\u00ac\u00c3\u00a2\u00e2\u20ac\u017e\u00c2\u00a2t have eyebrows.", "out": "The Mona Lisa doesn\u2019t have eyebrows.", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"], ["encode", "sloppy-windows-1252"], ["decode", "utf-8"], ["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "The Mona Lisa doesn't have eyebrows.", "out": "The Mona Lisa doesn't have eyebrows.", "plan": []}
+{"in": "#\u2568\u2510\u2564\u00c7\u2568\u2591\u2568\u2593\u2568\u2555\u2568\u2557\u2564\u00ee\u2568\u255c\u2568\u255b\u2568\u2561\u2568\u2510\u2568\u2555\u2564\u00e9\u2568\u2591\u2568\u255c\u2568\u2555\u2568\u2561", "out": "#\u043f\u0440\u0430\u0432\u0438\u043b\u044c\u043d\u043e\u0435\u043f\u0438\u0442\u0430\u043d\u0438\u0435", "plan": [["encode", "cp437"], ["decode", "utf-8"]]}
+{"in": "#\u043f\u0440\u0430\u0432\u0438\u043b\u044c\u043d\u043e\u0435\u043f\u0438\u0442\u0430\u043d\u0438\u0435", "out": "#\u043f\u0440\u0430\u0432\u0438\u043b\u044c\u043d\u043e\u0435\u043f\u0438\u0442\u0430\u043d\u0438\u0435", "plan": []}
+{"in": "H\u00c3\u00b4tel de Police", "out": "H\u00f4tel de Police", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "H\u00f4tel de Police", "out": "H\u00f4tel de Police", "plan": []}
+{"in": "Li\u0102\u00a8ge Avenue de l'H\u0102\u00b4pital", "out": "Li\u00e8ge Avenue de l'H\u00f4pital", "plan": [["encode", "sloppy-windows-1250"], ["decode", "utf-8"]]}
+{"in": "Li\u00e8ge Avenue de l'H\u00f4pital", "out": "Li\u00e8ge Avenue de l'H\u00f4pital", "plan": []}
+{"in": "T\u00e1\u00ba\u00a1i sao gi\u00c3\u00a1 h\u00e1\u00ba\u00a1t s\u00e1\u00ba\u00a7u ri\u00c3\u00aang l\u00e1\u00ba\u00a1i l\u00c3\u00aan gi\u00c3\u00a1?", "out": "T\u1ea1i sao gi\u00e1 h\u1ea1t s\u1ea7u ri\u00eang l\u1ea1i l\u00ean gi\u00e1?", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "T\u1ea1i sao gi\u00e1 h\u1ea1t s\u1ea7u ri\u00eang l\u1ea1i l\u00ean gi\u00e1?", "out": "T\u1ea1i sao gi\u00e1 h\u1ea1t s\u1ea7u ri\u00eang l\u1ea1i l\u00ean gi\u00e1?", "plan": []}
+{"in": "\u0397 \u00a8\u03b1\u03bd\u03b1\u03c4\u03c1\u03bf\u03c6\u03ae\u00a8 \u03b4\u03c5\u03c3\u03c4\u03c5\u03c7\u03ce\u03c2 \u03b1\u03c0\u03cc \u03c4\u03bf\u03c5\u03c2 \u03c0\u03c1\u03bf\u03c0\u03bf\u03bd\u03b7\u03c4\u03ad\u03c2", "out": "\u0397 \u00a8\u03b1\u03bd\u03b1\u03c4\u03c1\u03bf\u03c6\u03ae\u00a8 \u03b4\u03c5\u03c3\u03c4\u03c5\u03c7\u03ce\u03c2 \u03b1\u03c0\u03cc \u03c4\u03bf\u03c5\u03c2 \u03c0\u03c1\u03bf\u03c0\u03bf\u03bd\u03b7\u03c4\u03ad\u03c2", "plan": []}
+{"in": "Humanized HLA-DR4.RagKO.IL2R\u00ce\u00b3cKO.NOD (DRAG) mice sustain the complex vertebrate life cycle of Plasmodium falciparum malaria.", "out": "Humanized HLA-DR4.RagKO.IL2R\u03b3cKO.NOD (DRAG) mice sustain the complex vertebrate life cycle of Plasmodium falciparum malaria.", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "Humanized HLA-DR4.RagKO.IL2R\u03b3cKO.NOD (DRAG) mice sustain the complex vertebrate life cycle of Plasmodium falciparum malaria.", "out": "Humanized HLA-DR4.RagKO.IL2R\u03b3cKO.NOD (DRAG) mice sustain the complex vertebrate life cycle of Plasmodium falciparum malaria.", "plan": []}
+{"in": "higher values (\u201c+\u201d and \u201c\u00d7\u201d curves) in the superficial region", "out": "higher values (\u201c+\u201d and \u201c\u00d7\u201d curves) in the superficial region", "plan": []}
+{"in": "higher values (\"+\" and \"\u00d7\" curves) in the superficial region", "out": "higher values (\"+\" and \"\u00d7\" curves) in the superficial region", "plan": []}
+{"in": "It\u00c3?\u00c2\u00a2\u00e2?\u00ac\u00e2?\u00a2s classic. It\u00c3?\u00c2\u00a2\u00e2?\u00ac\u00e2?\u00a2s epic. It\u00c3?\u00c2\u00a2\u00e2?\u00ac\u00e2?\u00a2s ELIZABETH BENNET for goodness\u00c3?\u00c2\u00a2\u00e2?\u00ac\u00e2?\u00a2 sake!", "out": "It\ufffd\u00a2\ufffd\ufffds classic. It\ufffd\u00a2\ufffd\ufffds epic. It\ufffd\u00a2\ufffd\ufffds ELIZABETH BENNET for goodness\ufffd\u00a2\ufffd\ufffd sake!", "plan": [["encode", "sloppy-windows-1252"], ["transcode", "replace_lossy_sequences"], ["decode", "utf-8"]]}
+{"in": "It\ufffd\u00a2\ufffd\ufffds classic. It\ufffd\u00a2\ufffd\ufffds epic. It\ufffd\u00a2\ufffd\ufffds ELIZABETH BENNET for goodness\ufffd\u00a2\ufffd\ufffd sake!", "out": "It\ufffd\u00a2\ufffd\ufffds classic. It\ufffd\u00a2\ufffd\ufffds epic. It\ufffd\u00a2\ufffd\ufffds ELIZABETH BENNET for goodness\ufffd\u00a2\ufffd\ufffd sake!", "plan": []}
+{"in": "Europa, Asia, \u0102\ufffdfrica, Norte, Am\u0102\u00a9rica Central y del Sur, Australia y Ocean\u0102\u00ada", "out": "Europa, Asia, \ufffdfrica, Norte, Am\u00e9rica Central y del Sur, Australia y Ocean\u00eda", "plan": [["encode", "sloppy-windows-1250"], ["transcode", "replace_lossy_sequences"], ["decode", "utf-8"]]}
+{"in": "Europa, Asia, \ufffdfrica, Norte, Am\u00e9rica Central y del Sur, Australia y Ocean\u00eda", "out": "Europa, Asia, \ufffdfrica, Norte, Am\u00e9rica Central y del Sur, Australia y Ocean\u00eda", "plan": []}
+{"in": "It was named\u00c2 \u00e2\u20ac\u017escars\u00c2\u00b4 stones\u00e2\u20ac\u015b after the rock-climbers who got hurt while climbing on it.", "out": "It was named\u00a0\u201escars\u00b4 stones\u201c after the rock-climbers who got hurt while climbing on it.", "plan": [["encode", "sloppy-windows-1250"], ["transcode", "restore_byte_a0"], ["decode", "utf-8"]]}
+{"in": "It was named\u00a0\"scars\u00b4 stones\" after the rock-climbers who got hurt while climbing on it.", "out": "It was named\u00a0\"scars\u00b4 stones\" after the rock-climbers who got hurt while climbing on it.", "plan": []}
+{"in": "It was named\u00c2\u00a0\u00e2\u0080\u009escars\u00c2\u00b4 stones\u00e2\u0080\u009c after the rock-climbers who got hurt while climbing on it.", "out": "It was named\u00a0\u201escars\u00b4 stones\u201c after the rock-climbers who got hurt while climbing on it.", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "M\u0102\u0104m dost t\u0139\u0099et\u0102\u00adho tis\u0102\u00adcilet\u0102\u00ad", "out": "M\u00e1m dost t\u0159et\u00edho tis\u00edcilet\u00ed", "plan": [["encode", "iso-8859-2"], ["decode", "utf-8"]]}
+{"in": "M\u00e1m dost t\u0159et\u00edho tis\u00edcilet\u00ed", "out": "M\u00e1m dost t\u0159et\u00edho tis\u00edcilet\u00ed", "plan": []}
+{"in": "\u00c3\u20ac tous mes fr\u00c3\u00a8res et soeurs dans la syriennet\u00c3\u00a9 comme dans l\u2019humanit\u00c3\u00a9, sans discrimination aucune, je vous souhaite bonne f\u00c3\u00aate \u00d8\u00b9\u00d9\u0160\u00d8\u00af \u00d8\u00b3\u00d8\u00b9\u00d9\u0160\u00d8\u00af.Que la paix, la libert\u00c3\u00a9, l\u2019\u00c3\u00a9galit\u00c3\u00a9, la fraternit\u00c3\u00a9 et la dignit\u00c3\u00a9 soient avec vous.Pardonnez ce ton un peu eccl\u00c3\u00a9siastique.", "out": "\u00c0 tous mes fr\u00e8res et soeurs dans la syriennet\u00e9 comme dans l\u2019humanit\u00e9, sans discrimination aucune, je vous souhaite bonne f\u00eate \u0639\u064a\u062f \u0633\u0639\u064a\u062f.Que la paix, la libert\u00e9, l\u2019\u00e9galit\u00e9, la fraternit\u00e9 et la dignit\u00e9 soient avec vous.Pardonnez ce ton un peu eccl\u00e9siastique.", "plan": [["apply", "decode_inconsistent_utf8"]]}
+{"in": "\u00c0 tous mes fr\u00e8res et soeurs dans la syriennet\u00e9 comme dans l'humanit\u00e9, sans discrimination aucune, je vous souhaite bonne f\u00eate \u0639\u064a\u062f \u0633\u0639\u064a\u062f.Que la paix, la libert\u00e9, l'\u00e9galit\u00e9, la fraternit\u00e9 et la dignit\u00e9 soient avec vous.Pardonnez ce ton un peu eccl\u00e9siastique.", "out": "\u00c0 tous mes fr\u00e8res et soeurs dans la syriennet\u00e9 comme dans l'humanit\u00e9, sans discrimination aucune, je vous souhaite bonne f\u00eate \u0639\u064a\u062f \u0633\u0639\u064a\u062f.Que la paix, la libert\u00e9, l'\u00e9galit\u00e9, la fraternit\u00e9 et la dignit\u00e9 soient avec vous.Pardonnez ce ton un peu eccl\u00e9siastique.", "plan": []}
+{"in": "\u0623\u0643\u062b\u0631 \u00d9\u2026\u00d9\u2020 \u00d9 \u00d9 \u00d9\u00a1 \u00d8\u00a8\u00d9\u201e\u00d8\u00af", "out": "\u0623\u0643\u062b\u0631 \u0645\u0646 \u00d9 \u00d9 \u00d9\u00a1 \u0628\u0644\u062f", "plan": [["apply", "decode_inconsistent_utf8"]]}
+{"in": "\u0623\u0643\u062b\u0631 \u0645\u0646 \u0660\u0660\u0661 \u0628\u0644\u062f", "out": "\u0623\u0643\u062b\u0631 \u0645\u0646 \u0660\u0660\u0661 \u0628\u0644\u062f", "plan": []}
+{"in": "vedere \u0102\u00aence\u0139\u0141o\u0139\u017aat\u00c4\u0083", "out": "vedere \u00eence\u0163o\u015fat\u0103", "plan": [["encode", "sloppy-windows-1250"], ["decode", "utf-8"]]}
+{"in": "vedere \u00eence\u0163o\u015fat\u0103", "out": "vedere \u00eence\u0163o\u015fat\u0103", "plan": []}
+{"in": "Nap\u0102\u00ad\u0139\u02c7te n\u0102\u02c7m !", "out": "Nap\u00ed\u0161te n\u00e1m !", "plan": [["encode", "sloppy-windows-1250"], ["decode", "utf-8"]]}
+{"in": "Nap\u00ed\u0161te n\u00e1m !", "out": "Nap\u00ed\u0161te n\u00e1m !", "plan": []}
+{"in": "DOS A\u00c3\u2018OS", "out": "DOS A\u00d1OS", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "DOS A\u00d1OS", "out": "DOS A\u00d1OS", "plan": []}
+{"in": "a bigger-than-expected \u0413\u201a\u0412\u04085.8bn rights issue to satisfy the new banking regulator", "out": "a bigger-than-expected \u00a35.8bn rights issue to satisfy the new banking regulator", "plan": [["encode", "sloppy-windows-1251"], ["decode", "utf-8"], ["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "a bigger-than-expected \u00a35.8bn rights issue to satisfy the new banking regulator", "out": "a bigger-than-expected \u00a35.8bn rights issue to satisfy the new banking regulator", "plan": []}
+{"in": "hotel $49 $\u00cc\u00b66\u00cc\u00b63\u00cc\u00b6 updated 2018", "out": "hotel $49 $\u03366\u03363\u0336 updated 2018", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "hotel $49 $\u03366\u03363\u0336 updated 2018", "out": "hotel $49 $\u03366\u03363\u0336 updated 2018", "plan": []}
+{"in": "\u00c3\u00a2\u00e2\u20ac\u009d\u00e2\u20ac\u2122(\u00c3\u00a2\u00c5\u2019\u00c2\u00a3\u00c3\u2039\u00e2\u20ac\u00ba\u00c3\u00a2\u00c5\u2019\u00c2\u00a3)\u00c3\u00a2\u00e2\u20ac\u009d\u00c5\u00bd", "out": "\u2512(\u2323\u02db\u2323)\u250e", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"], ["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "\u2512(\u2323\u02db\u2323)\u250e", "out": "\u2512(\u2323\u02db\u2323)\u250e", "plan": []}
+{"in": "\u00c3\u00a2\u00e2\u20ac\ufffd\u00e2\u20ac\u2122(\u00c3\u00a2\u00c5\u2019\u00c2\u00a3\u00c3\u2039\u00e2\u20ac\u00ba\u00c3\u00a2\u00c5\u2019\u00c2\u00a3)\u00c3\u00a2\u00e2\u20ac\ufffd\u00c5\u00bd", "out": "\ufffd(\u2323\u02db\u2323)\ufffd", "plan": [["encode", "sloppy-windows-1252"], ["transcode", "replace_lossy_sequences"], ["decode", "utf-8"], ["encode", "sloppy-windows-1252"], ["transcode", "replace_lossy_sequences"], ["decode", "utf-8"]]}
+{"in": "\ufffd(\u2323\u02db\u2323)\ufffd", "out": "\ufffd(\u2323\u02db\u2323)\ufffd", "plan": []}
+{"in": "The ICR has been upgraded to \u00e2\u20ac\u0153bb+\u00e2\u20ac? from \u00e2\u20ac\u0153bb\u00e2\u20ac?", "out": "The ICR has been upgraded to \u201cbb+\ufffd from \u201cbb\ufffd", "plan": [["encode", "sloppy-windows-1252"], ["transcode", "replace_lossy_sequences"], ["decode", "utf-8"]]}
+{"in": "The ICR has been upgraded to \"bb+\ufffd from \"bb\ufffd", "out": "The ICR has been upgraded to \"bb+\ufffd from \"bb\ufffd", "plan": []}
+{"in": "I just figured out how to tweet emojis! \u00e2\u009a\u00bd\u00ed\u00a0\u00bd\u00ed\u00b8\u0080\u00ed\u00a0\u00bd\u00ed\u00b8\u0081\u00ed\u00a0\u00bd\u00ed\u00b8\u0082\u00ed\u00a0\u00bd\u00ed\u00b8\u0086\u00ed\u00a0\u00bd\u00ed\u00b8\u008e\u00ed\u00a0\u00bd\u00ed\u00b8\u008e\u00ed\u00a0\u00bd\u00ed\u00b8\u008e\u00ed\u00a0\u00bd\u00ed\u00b8\u008e", "out": "I just figured out how to tweet emojis! \u26bd\ud83d\ude00\ud83d\ude01\ud83d\ude02\ud83d\ude06\ud83d\ude0e\ud83d\ude0e\ud83d\ude0e\ud83d\ude0e", "plan": [["encode", "latin-1"], ["decode", "utf-8-variants"]]}
+{"in": "I just figured out how to tweet emojis! \u26bd\ud83d\ude00\ud83d\ude01\ud83d\ude02\ud83d\ude06\ud83d\ude0e\ud83d\ude0e\ud83d\ude0e\ud83d\ude0e", "out": "I just figured out how to tweet emojis! \u26bd\ud83d\ude00\ud83d\ude01\ud83d\ude02\ud83d\ude06\ud83d\ude0e\ud83d\ude0e\ud83d\ude0e\ud83d\ude0e", "plan": []}
+{"in": "Arsenal v Wolfsburg: pre-season friendly \u00e2\u0080\u00e2\u0080\u009c live!", "out": "Arsenal v Wolfsburg: pre-season friendly \u00e2\u20ac\u00e2\u20ac\u0153 live!", "plan": [["encode", "latin-1"], ["decode", "windows-1252"]]}
+{"in": "Arsenal v Wolfsburg: pre-season friendly \u2013 live!", "out": "Arsenal v Wolfsburg: pre-season friendly \u2013 live!", "plan": []}
+{"in": "\u00e3\u2020\u00e2\u20ac\u2122\u00e3\u0192\u00e2\u20ac \u00e3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2\u00e3\u0192\u00e6\u2019\u00e3\u201a\u00e2\u00a2\u00e3\u0192\u00e2\u00a2\u00e3\u00a2\u00e2\u201a\u00ac\u00e5\u00a1\u00e3\u201a\u00e2\u00ac\u00e3\u0192\u00e2\u20ac\u0161\u00e3\u201a\u00e2", "out": "\u00e3\u2020\u00e2\u20ac\u2122\u00e3\u0192\u00e2\u20ac \u00e3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2\u00e3\u0192\u00e6\u2019\u00e3\u201a\u00e2\u00a2\u00e3\u0192\u00e2\u00a2\u00e3\u00a2\u00e2\u201a\u00ac\u00e5\u00a1\u00e3\u201a\u00e2\u00ac\u00e3\u0192\u00e2\u20ac\u0161\u00e3\u201a\u00e2", "plan": []}
+{"in": "\u00e3\u2020\u00e2\u20ac\u2122\u00e3\u0192\u00e2\u20ac \u00e3\u00a2\u00e2'\u00ac\u00e2\"\u00a2\u00e3\u0192\u00e6'\u00e3'\u00e2\u00a2\u00e3\u0192\u00e2\u00a2\u00e3\u00a2\u00e2'\u00ac\u00e5\u00a1\u00e3'\u00e2\u00ac\u00e3\u0192\u00e2\u20ac\u0161\u00e3'\u00e2", "out": "\u00e3\u2020\u00e2\u20ac\u2122\u00e3\u0192\u00e2\u20ac \u00e3\u00a2\u00e2'\u00ac\u00e2\"\u00a2\u00e3\u0192\u00e6'\u00e3'\u00e2\u00a2\u00e3\u0192\u00e2\u00a2\u00e3\u00a2\u00e2'\u00ac\u00e5\u00a1\u00e3'\u00e2\u00ac\u00e3\u0192\u00e2\u20ac\u0161\u00e3'\u00e2", "plan": []}
+{"in": "Ecuador\u00e2\u0080\u0099s \u00e2\u0080\u0098purely political decision on Assange\u00e2\u0080\u0099 is likely result of \u00e2\u0080\u0098US pressure\u00e2\u0080\u0099\u0085", "out": "Ecuador\u2019s \u2018purely political decision on Assange\u2019 is likely result of \u2018US pressure\u2019\u2026", "plan": [["apply", "decode_inconsistent_utf8"], ["transcode", "fix_c1_controls"]]}
+{"in": "Ecuador's 'purely political decision on Assange' is likely result of 'US pressure'\u2026", "out": "Ecuador's 'purely political decision on Assange' is likely result of 'US pressure'\u2026", "plan": []}
+{"in": "Ecuador\u00e2\u0080\u0099s \u00e2\u0080\u0098purely political decision on Assange\u00e2\u0080\u0099 is likely result of \u00e2\u0080\u0098US pressure\u00e2\u0080\u0099\u2026", "out": "Ecuador\u2019s \u2018purely political decision on Assange\u2019 is likely result of \u2018US pressure\u2019\u2026", "plan": [["apply", "decode_inconsistent_utf8"]]}
+{"in": "Campeonatos > III Divis\u00c3\u00a3o - S\u00c3\u00a9rie F > Jornadas Classifica\u00e7\u00e3o", "out": "Campeonatos > III Divis\u00e3o - S\u00e9rie F > Jornadas Classifica\u00e7\u00e3o", "plan": [["apply", "decode_inconsistent_utf8"]]}
+{"in": "Campeonatos > III Divis\u00e3o - S\u00e9rie F > Jornadas Classifica\u00e7\u00e3o", "out": "Campeonatos > III Divis\u00e3o - S\u00e9rie F > Jornadas Classifica\u00e7\u00e3o", "plan": []}
+{"in": "\u0149 Chloroplas is \u0149 organel wat in fotosinterende plante voorkom.", "out": "\u0149 Chloroplas is \u0149 organel wat in fotosinterende plante voorkom.", "plan": []}
+{"in": "'n Chloroplas is 'n organel wat in fotosinterende plante voorkom.", "out": "'n Chloroplas is 'n organel wat in fotosinterende plante voorkom.", "plan": []}
+{"in": "izum \u201ebootstrap load\u201c koji je kori\u0161te\u01ccem polisilicijskog sloja proizveo dovo\u01c9no dobre kondenzatore na \u010dipu", "out": "izum \u201ebootstrap load\u201c koji je kori\u0161te\u01ccem polisilicijskog sloja proizveo dovo\u01c9no dobre kondenzatore na \u010dipu", "plan": []}
+{"in": "izum \"bootstrap load\" koji je kori\u0161tenjem polisilicijskog sloja proizveo dovoljno dobre kondenzatore na \u010dipu", "out": "izum \"bootstrap load\" koji je kori\u0161tenjem polisilicijskog sloja proizveo dovoljno dobre kondenzatore na \u010dipu", "plan": []}
+{"in": "Nicol\u00c3\u00a1s", "out": "Nicol\u00e1s", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "Nicol\u00e1s", "out": "Nicol\u00e1s", "plan": []}
+{"in": "wei\u221a\u00fc", "out": "wei\u00df", "plan": [["encode", "macroman"], ["decode", "utf-8"]]}
+{"in": "wei\u00df", "out": "wei\u00df", "plan": []}
+{"in": "Bremer/Mccoy \u2013 Dr\u00c3\u00a5ber", "out": "Bremer/Mccoy \u2013 Dr\u00c3\u00a5ber", "plan": []}
+{"in": "Con il corpo e lo spirito ammaccato,\u00a0\u00e8 come se nel cuore avessi un vetro conficcato.", "out": "Con il corpo e lo spirito ammaccato,\u00a0\u00e8 come se nel cuore avessi un vetro conficcato.", "plan": []}
+{"in": "4288\u00d7\u2026", "out": "4288\u00d7\u2026", "plan": []}
+{"in": "``toda produzida pronta pra assa a\u00ed\u00b4\u00b4", "out": "``toda produzida pronta pra assa a\u00ed\u00b4\u00b4", "plan": []}
+{"in": "HUHLL \u00d5\u2026", "out": "HUHLL \u00d5\u2026", "plan": []}
+{"in": "RETWEET SE VOC\u00ca\u2026", "out": "RETWEET SE VOC\u00ca\u2026", "plan": []}
+{"in": "PARCE QUE SUR LEURS PLAQUES IL Y MARQU\u00c9\u2026", "out": "PARCE QUE SUR LEURS PLAQUES IL Y MARQU\u00c9\u2026", "plan": []}
+{"in": "TEM QUE SEGUIR, SDV S\u00d3\u2026", "out": "TEM QUE SEGUIR, SDV S\u00d3\u2026", "plan": []}
+{"in": "Join ZZAJ\u00c9\u2019s Official Fan List and receive news, events, and more!", "out": "Join ZZAJ\u00c9\u2019s Official Fan List and receive news, events, and more!", "plan": []}
+{"in": "Join ZZAJ\u00c9's Official Fan List and receive news, events, and more!", "out": "Join ZZAJ\u00c9's Official Fan List and receive news, events, and more!", "plan": []}
+{"in": "L\u2019\u00e9pisode 8 est trop fou ouahh", "out": "L\u2019\u00e9pisode 8 est trop fou ouahh", "plan": []}
+{"in": "L'\u00e9pisode 8 est trop fou ouahh", "out": "L'\u00e9pisode 8 est trop fou ouahh", "plan": []}
+{"in": "\u00d4\u00f4\u00f4 VIDA MINHA", "out": "\u00d4\u00f4\u00f4 VIDA MINHA", "plan": []}
+{"in": "[x]\u00a0\u00a9", "out": "[x]\u00a0\u00a9", "plan": []}
+{"in": "2012\u2014\u221e", "out": "2012\u2014\u221e", "plan": []}
+{"in": "SENS\u0415 - Oleg Tsedryk", "out": "SENS\u0415 - Oleg Tsedryk", "plan": []}
+{"in": "OK??:(   `\u00ac\u00b4    ):", "out": "OK??:(   `\u00ac\u00b4    ):", "plan": []}
+{"in": "( o\u00ac\u00f4 )", "out": "( o\u00ac\u00f4 )", "plan": []}
+{"in": "\u2206\u00b0", "out": "\u2206\u00b0", "plan": []}
+{"in": "ESSE CARA AI QUEM \u00c9\u00bf", "out": "ESSE CARA AI QUEM \u00c9\u00bf", "plan": []}
+{"in": "``hogwarts nao existe, voce nao vai pegar o trem pra l\u00e1\u00b4\u00b4", "out": "``hogwarts nao existe, voce nao vai pegar o trem pra l\u00e1\u00b4\u00b4", "plan": []}
+{"in": "SELK\u00c4\u00a0EDELL\u00c4\u00a0MAAHAN via @YouTube", "out": "SELK\u00c4\u00a0EDELL\u00c4\u00a0MAAHAN via @YouTube", "plan": []}
+{"in": "Offering 5\u00d7\u00a335 pin ups", "out": "Offering 5\u00d7\u00a335 pin ups", "plan": []}
+{"in": "NESTL\u00c9\u00ae requiere contratar personal para diferentes areas a nivel nacional e internacional", "out": "NESTL\u00c9\u00ae requiere contratar personal para diferentes areas a nivel nacional e internacional", "plan": []}
+{"in": "Connect with \u0100\u00f8 on Facebook", "out": "Connect with \u0100\u00f8 on Facebook", "plan": []}
+{"in": "C'est vrai que nous n'en avons pas encore beaucoup parl\u00e9\u0085 Tu sais, \u00e7a fait de nombreuses ann\u00e9es", "out": "C'est vrai que nous n'en avons pas encore beaucoup parl\u00e9\u2026 Tu sais, \u00e7a fait de nombreuses ann\u00e9es", "plan": [["apply", "decode_inconsistent_utf8"]]}
+{"in": "C'est vrai que nous n'en avons pas encore beaucoup parl\u00e9\u2026 Tu sais, \u00e7a fait de nombreuses ann\u00e9es", "out": "C'est vrai que nous n'en avons pas encore beaucoup parl\u00e9\u2026 Tu sais, \u00e7a fait de nombreuses ann\u00e9es", "plan": []}
+{"in": "ART TRIP \u00c3\u00a0 l'office de tourisme", "out": "ART TRIP \u00e0 l'office de tourisme", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "ART TRIP \u00e0 l'office de tourisme", "out": "ART TRIP \u00e0 l'office de tourisme", "plan": []}
+{"in": "This is signi\u043f\u00ac\u0403cantly lower than the respective share", "out": "This is signi\ufb01cantly lower than the respective share", "plan": [["encode", "sloppy-windows-1251"], ["decode", "utf-8"]]}
+{"in": "This is significantly lower than the respective share", "out": "This is significantly lower than the respective share", "plan": []}
+{"in": "voil\u00c3  le travail", "out": "voil\u00e0 le travail", "plan": [["encode", "latin-1"], ["transcode", "restore_byte_a0"], ["decode", "utf-8"]]}
+{"in": "voil\u00e0 le travail", "out": "voil\u00e0 le travail", "plan": []}
+{"in": "voil\u00c3 le travail", "out": "voil\u00e0 le travail", "plan": [["encode", "latin-1"], ["transcode", "restore_byte_a0"], ["decode", "utf-8"]]}
+{"in": "C O N C L U S \u00c3 O", "out": "C O N C L U S \u00c3 O", "plan": []}
+{"in": "\u00c3 perturber la r\u00c3\u00a9flexion des th\u00c3\u00a9ologiens jusqu'\u00c3 nos jours", "out": "\u00e0 perturber la r\u00e9flexion des th\u00e9ologiens jusqu'\u00e0 nos jours", "plan": [["encode", "latin-1"], ["transcode", "restore_byte_a0"], ["decode", "utf-8"]]}
+{"in": "\u00e0 perturber la r\u00e9flexion des th\u00e9ologiens jusqu'\u00e0 nos jours", "out": "\u00e0 perturber la r\u00e9flexion des th\u00e9ologiens jusqu'\u00e0 nos jours", "plan": []}
+{"in": "Le bar\u00c3\u00a8me forfaitaire permet l\u2019\u00c3\u00a9valuation des frais de d\u00c3\u00a9placement relatifs \u00c3 l\u2019utilisation", "out": "Le bar\u00e8me forfaitaire permet l\u2019\u00e9valuation des frais de d\u00e9placement relatifs \u00e0 l\u2019utilisation", "plan": [["apply", "decode_inconsistent_utf8"]]}
+{"in": "Le bar\u00e8me forfaitaire permet l'\u00e9valuation des frais de d\u00e9placement relatifs \u00e0 l'utilisation", "out": "Le bar\u00e8me forfaitaire permet l'\u00e9valuation des frais de d\u00e9placement relatifs \u00e0 l'utilisation", "plan": []}
+{"in": "com especial aten\u00c3\u00a7\u00c3\u00a3o \u00c3 s crian\u00c3\u00a7as", "out": "com especial aten\u00e7\u00e3o \u00e0s crian\u00e7as", "plan": [["encode", "latin-1"], ["transcode", "restore_byte_a0"], ["decode", "utf-8"]]}
+{"in": "com especial aten\u00e7\u00e3o \u00e0s crian\u00e7as", "out": "com especial aten\u00e7\u00e3o \u00e0s crian\u00e7as", "plan": []}
+{"in": "Troisi\u00c3\u00a8me \u00c3\u00a9dition pour ce festival qui persiste et signe \u00c3 s'\u00c3\u00a9loigner des grands axes pour prendre les contre-all\u00c3\u00a9es en 16 concerts dans 7 villes de 2 pays voisins.", "out": "Troisi\u00e8me \u00e9dition pour ce festival qui persiste et signe \u00e0 s'\u00e9loigner des grands axes pour prendre les contre-all\u00e9es en 16 concerts dans 7 villes de 2 pays voisins.", "plan": [["encode", "latin-1"], ["transcode", "restore_byte_a0"], ["decode", "utf-8"]]}
+{"in": "Troisi\u00e8me \u00e9dition pour ce festival qui persiste et signe \u00e0 s'\u00e9loigner des grands axes pour prendre les contre-all\u00e9es en 16 concerts dans 7 villes de 2 pays voisins.", "out": "Troisi\u00e8me \u00e9dition pour ce festival qui persiste et signe \u00e0 s'\u00e9loigner des grands axes pour prendre les contre-all\u00e9es en 16 concerts dans 7 villes de 2 pays voisins.", "plan": []}
+{"in": "La r\u0413\u00a9gion de Dnepropetrovsk se trouve \u0413 l\u0432\u0402\u2122ouest de l\u0432\u0402\u2122Ukraine", "out": "La r\u00e9gion de Dnepropetrovsk se trouve \u00e0 l\u2019ouest de l\u2019Ukraine", "plan": [["encode", "sloppy-windows-1251"], ["transcode", "restore_byte_a0"], ["decode", "utf-8"]]}
+{"in": "La r\u00e9gion de Dnepropetrovsk se trouve \u00e0 l'ouest de l'Ukraine", "out": "La r\u00e9gion de Dnepropetrovsk se trouve \u00e0 l'ouest de l'Ukraine", "plan": []}
+{"in": "eliminado o ant\u00c3\u00adgeno e mantidos os n\u00c3\u00adveis de anticorpos, surgem as condi\u00c3\u00a7\u00c3\u00b5es necess\u00c3\u00a1rias ao estabelecimento do granuloma, semelhante \u00c3 quele observado nas les\u00c3\u00b5es por imunocomplexo em excesso de anticorpos", "out": "eliminado o ant\u00edgeno e mantidos os n\u00edveis de anticorpos, surgem as condi\u00e7\u00f5es necess\u00e1rias ao estabelecimento do granuloma, semelhante \u00e0quele observado nas les\u00f5es por imunocomplexo em excesso de anticorpos", "plan": [["encode", "latin-1"], ["transcode", "restore_byte_a0"], ["decode", "utf-8"]]}
+{"in": "eliminado o ant\u00edgeno e mantidos os n\u00edveis de anticorpos, surgem as condi\u00e7\u00f5es necess\u00e1rias ao estabelecimento do granuloma, semelhante \u00e0quele observado nas les\u00f5es por imunocomplexo em excesso de anticorpos", "out": "eliminado o ant\u00edgeno e mantidos os n\u00edveis de anticorpos, surgem as condi\u00e7\u00f5es necess\u00e1rias ao estabelecimento do granuloma, semelhante \u00e0quele observado nas les\u00f5es por imunocomplexo em excesso de anticorpos", "plan": []}
+{"in": "\u00e2 \u20ac \u00f0\u0178\u201c\ufffd\u00c2 Regulamento: \u00e2 \u20ac \u00e2\u0161 \u00ef\u00b8\ufffd As pessoas que marcarem nos coment\u00c3\u00a1rios perfis empresariais e/ou de marcas, personalidades ou fake ser\u00c3\u00a3o desclassificadas. \u00e2\u0161 \u00ef\u00b8\ufffd Podem participar pessoas residentes em Petrolina/PE ou Juazeiro/BA, desde que se comprometam a retirar o pr\u00c3\u00aamio em nosso endere\u00c3\u00a7o. Funcion\u00c3\u00a1rios est\u00c3\u00a3o vetados. \u00e2\u0161 \u00ef\u00b8\ufffd Ser\u00c3\u00a3o v\u00c3\u00a1lidos os coment\u00c3\u00a1rios postados at\u00c3\u00a9 16h, do dia 31/03/2018. E o resultado ser\u00c3\u00a1 divulgado at\u00c3\u00a9 \u00c3 s 19h do mesmo dia em uma nova publica\u00c3\u00a7\u00c3\u00a3o em nosso instagram. \u00e2 \u20ac Boa sorte!!!\u00c2 \u00f0\u0178\u02dc\u20ac\u00f0\u0178\ufffd\u00b0", "out": "\u2800 \ufffd\u00a0Regulamento: \u2800 \u26a0\ufffd As pessoas que marcarem nos coment\u00e1rios perfis empresariais e/ou de marcas, personalidades ou fake ser\u00e3o desclassificadas. \u26a0\ufffd Podem participar pessoas residentes em Petrolina/PE ou Juazeiro/BA, desde que se comprometam a retirar o pr\u00eamio em nosso endere\u00e7o. Funcion\u00e1rios est\u00e3o vetados. \u26a0\ufffd Ser\u00e3o v\u00e1lidos os coment\u00e1rios postados at\u00e9 16h, do dia 31/03/2018. E o resultado ser\u00e1 divulgado at\u00e9 \u00e0s 19h do mesmo dia em uma nova publica\u00e7\u00e3o em nosso instagram. \u2800 Boa sorte!!!\u00a0\ud83d\ude00\ufffd", "plan": [["encode", "sloppy-windows-1252"], ["transcode", "restore_byte_a0"], ["transcode", "replace_lossy_sequences"], ["decode", "utf-8"]]}
+{"in": "\u2800 \ufffd\u00a0Regulamento: \u2800 \u26a0\ufffd As pessoas que marcarem nos coment\u00e1rios perfis empresariais e/ou de marcas, personalidades ou fake ser\u00e3o desclassificadas. \u26a0\ufffd Podem participar pessoas residentes em Petrolina/PE ou Juazeiro/BA, desde que se comprometam a retirar o pr\u00eamio em nosso endere\u00e7o. Funcion\u00e1rios est\u00e3o vetados. \u26a0\ufffd Ser\u00e3o v\u00e1lidos os coment\u00e1rios postados at\u00e9 16h, do dia 31/03/2018. E o resultado ser\u00e1 divulgado at\u00e9 \u00e0s 19h do mesmo dia em uma nova publica\u00e7\u00e3o em nosso instagram. \u2800 Boa sorte!!!\u00a0\ud83d\ude00\ufffd", "out": "\u2800 \ufffd\u00a0Regulamento: \u2800 \u26a0\ufffd As pessoas que marcarem nos coment\u00e1rios perfis empresariais e/ou de marcas, personalidades ou fake ser\u00e3o desclassificadas. \u26a0\ufffd Podem participar pessoas residentes em Petrolina/PE ou Juazeiro/BA, desde que se comprometam a retirar o pr\u00eamio em nosso endere\u00e7o. Funcion\u00e1rios est\u00e3o vetados. \u26a0\ufffd Ser\u00e3o v\u00e1lidos os coment\u00e1rios postados at\u00e9 16h, do dia 31/03/2018. E o resultado ser\u00e1 divulgado at\u00e9 \u00e0s 19h do mesmo dia em uma nova publica\u00e7\u00e3o em nosso instagram. \u2800 Boa sorte!!!\u00a0\ud83d\ude00\ufffd", "plan": []}
+{"in": "C\u00c3\u00a0nan nan G\u00c3\u00a0idheal", "out": "C\u00e0nan nan G\u00e0idheal", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "C\u00e0nan nan G\u00e0idheal", "out": "C\u00e0nan nan G\u00e0idheal", "plan": []}
+{"in": "tiene demora y est\u00e1 \u0093pr\u00f3ximo a resolverse\u0094", "out": "tiene demora y est\u00e1 \u201cpr\u00f3ximo a resolverse\u201d", "plan": [["apply", "decode_inconsistent_utf8"], ["transcode", "fix_c1_controls"]]}
+{"in": "tiene demora y est\u00e1 \"pr\u00f3ximo a resolverse\"", "out": "tiene demora y est\u00e1 \"pr\u00f3ximo a resolverse\"", "plan": []}
+{"in": "Xem clip h\u0102 i, phim h\u0102 i m\u00e1\u00bb\u203ai hay nh\u00e1\u015f\u0104t", "out": "Xem clip h\u00e0 i, phim h\u00e0 i m\u1edbi hay nh\u1ea5t", "plan": [["encode", "sloppy-windows-1250"], ["transcode", "restore_byte_a0"], ["decode", "utf-8"]]}
+{"in": "Xem clip h\u00e0i, phim h\u00e0i m\u1edbi hay nh\u1ea5t", "out": "Xem clip h\u00e0i, phim h\u00e0i m\u1edbi hay nh\u1ea5t", "plan": []}
+{"in": "Engkau masih yg terindah, indah di dalam hatiku\u00e2\u2122\u00ab~", "out": "Engkau masih yg terindah, indah di dalam hatiku\u266b~", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "Engkau masih yg terindah, indah di dalam hatiku\u266b~", "out": "Engkau masih yg terindah, indah di dalam hatiku\u266b~", "plan": []}
+{"in": "Deja dos heridos hundimiento de barco tur\u0092stico en Acapulco.", "out": "Deja dos heridos hundimiento de barco tur\u2019stico en Acapulco.", "plan": [["encode", "latin-1"], ["decode", "windows-1252"]]}
+{"in": "Deja dos heridos hundimiento de barco tur\u00edstico en Acapulco.", "out": "Deja dos heridos hundimiento de barco tur\u00edstico en Acapulco.", "plan": []}
+{"in": "\u252c\u2510que diferencia hay?", "out": "\u252c\u2510que diferencia hay?", "plan": []}
+{"in": "\u00bfque diferencia hay?", "out": "\u00bfque diferencia hay?", "plan": []}
+{"in": "Habitantes de Coatl\u0087n conf\u0092an en proyecto de edil electo independiente", "out": "Habitantes de Coatl\u2021n conf\u2019an en proyecto de edil electo independiente", "plan": [["encode", "latin-1"], ["decode", "windows-1252"]]}
+{"in": "Habitantes de Coatl\u00e1n conf\u00edan en proyecto de edil electo independiente", "out": "Habitantes de Coatl\u00e1n conf\u00edan en proyecto de edil electo independiente", "plan": []}
+{"in": "faites attention \u0413 bien vous renseigner avant sur le m\u0413\u00a9dicament", "out": "faites attention \u0413 bien vous renseigner avant sur le m\u0413\u00a9dicament", "plan": []}
+{"in": "faites attention \u00e0 bien vous renseigner avant sur le m\u00e9dicament", "out": "faites attention \u00e0 bien vous renseigner avant sur le m\u00e9dicament", "plan": []}
+{"in": "Blog Traffic Tip 2 \u0432\u0402\u201c Broadcast Email Your Blog", "out": "Blog Traffic Tip 2 \u2013 Broadcast Email Your Blog", "plan": [["encode", "sloppy-windows-1251"], ["decode", "utf-8"]]}
+{"in": "Blog Traffic Tip 2 \u2013 Broadcast Email Your Blog", "out": "Blog Traffic Tip 2 \u2013 Broadcast Email Your Blog", "plan": []}
+{"in": "S&P Confirms Ukrsotsbank\u0432\u0402\u2122s \u0432\u0402\u045aB-\u0432\u0402\u045a Rating", "out": "S&P Confirms Ukrsotsbank\u2019s \u201cB-\u201c Rating", "plan": [["encode", "sloppy-windows-1251"], ["decode", "utf-8"]]}
+{"in": "S&P Confirms Ukrsotsbank's \"B-\" Rating", "out": "S&P Confirms Ukrsotsbank's \"B-\" Rating", "plan": []}
+{"in": "onge\u00c3\u00abvenaard", "out": "onge\u00ebvenaard", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "onge\u00ebvenaard", "out": "onge\u00ebvenaard", "plan": []}
+{"in": "10\u00ce&frac14;s", "out": "10\u00ce&frac14;s", "plan": []}
+{"in": "10\u03bcs", "out": "10\u03bcs", "plan": []}
+{"in": "Oborzos, per. Vahbarz, fratarak\u00e1\u00a7 141", "out": "Oborzos, per. Vahbarz, fratarak\u00e1\u00a7 141", "plan": []}
+{"in": "M\u00c4\u00a3\u00c4M \u00cc\u00d1\u00cc Q \u00a3\u00c4G\u00cc G\u00c4L\u00c4W \u00d1\u00cdCH S\u00d6\u00c4\u00a3 \u00d1\u00dd\u00c4 $\u00da\u00c4M\u00cc Q \u00a3\u00c4G\u00cc G\u00c4K \u00c9\u00d1\u00c4K B\u00c4D\u00c4\u00d1....?????????,                     ......J\u00c4D\u00cd...", "out": "M\u00c4\u00a3\u00c4M \u00cc\u00d1\u00cc Q \u00a3\u00c4G\u00cc G\u00c4L\u00c4W \u00d1\u00cdCH S\u00d6\u00c4\u00a3 \u00d1\u00dd\u00c4 $\u00da\u00c4M\u00cc Q \u00a3\u00c4G\u00cc G\u00c4K \u00c9\u00d1\u00c4K B\u00c4D\u00c4\u00d1....?????????,                     ......J\u00c4D\u00cd...", "plan": []}
+{"in": "Merci de t\u201a\u00c4\u00f6\u221a\u2020\u221a\u2202\u00ac\u00a8\u00ac\u00a9l\u201a\u00c4\u00f6\u221a\u2020\u221a\u2202\u00ac\u00a8\u00ac\u00a9charger le plug-in Flash Player 8", "out": "Merci de t\u00e9l\u00e9charger le plug-in Flash Player 8", "plan": [["encode", "macroman"], ["decode", "utf-8"], ["encode", "macroman"], ["decode", "utf-8"], ["encode", "macroman"], ["decode", "utf-8"]]}
+{"in": "Merci de t\u00e9l\u00e9charger le plug-in Flash Player 8", "out": "Merci de t\u00e9l\u00e9charger le plug-in Flash Player 8", "plan": []}
+{"in": "Merci de bien vouloir activiter le Javascript dans votre navigateur web afin d'en profiter\u201a\u00c4\u00b6", "out": "Merci de bien vouloir activiter le Javascript dans votre navigateur web afin d'en profiter\u2026", "plan": [["encode", "macroman"], ["decode", "utf-8"]]}
+{"in": "Merci de bien vouloir activiter le Javascript dans votre navigateur web afin d'en profiter\u2026", "out": "Merci de bien vouloir activiter le Javascript dans votre navigateur web afin d'en profiter\u2026", "plan": []}
+{"in": "Le Vigne di Zam\u221a\u2264", "out": "Le Vigne di Zam\u00f2", "plan": [["encode", "macroman"], ["decode", "utf-8"]]}
+{"in": "Le Vigne di Zam\u00f2", "out": "Le Vigne di Zam\u00f2", "plan": []}
+{"in": "Sarai ricontattato dal nostro Esperto al pi\u221a\u03c0 presto.", "out": "Sarai ricontattato dal nostro Esperto al pi\u221a\u03c0 presto.", "plan": []}
+{"in": "Sarai ricontattato dal nostro Esperto al pi\u00f9 presto.", "out": "Sarai ricontattato dal nostro Esperto al pi\u00f9 presto.", "plan": []}
+{"in": "\u00c5 veices ba\u00c5\u2020\u00c4\u00b7ieri gaida konkr\u00c4\u201ctus invest\u00c4\u00abciju projektus", "out": "\u0160veices ba\u0146\u0137ieri gaida konkr\u0113tus invest\u012bciju projektus", "plan": [["encode", "sloppy-windows-1252"], ["transcode", "restore_byte_a0"], ["decode", "utf-8"]]}
+{"in": "\u0160veices ba\u0146\u0137ieri gaida konkr\u0113tus invest\u012bciju projektus", "out": "\u0160veices ba\u0146\u0137ieri gaida konkr\u0113tus invest\u012bciju projektus", "plan": []}
+{"in": "Saeim\u0192\u00c5 iev\u0192\u00ecl\u0192\u00ect\u0192\u00c5s partijas \"Progres\u0192\u00b4vie\" l\u0192\u00b4dzvad\u0192\u00b4t\u0192\u00c5ja Anto\u2248\u00dcina \u2248\u00d6ena\u2248\u00b0eva atbild uz \u2248\u00e6urn\u0192\u00c5listu jaut\u0192\u00c5jumiem p\u0192\u00ecc partijas tik\u2248\u00b0an\u0192\u00c5s ar Valsts prezidentu R\u0192\u00b4gas pil\u0192\u00b4,", "out": "Saeim\u0101 iev\u0113l\u0113t\u0101s partijas \"Progres\u012bvie\" l\u012bdzvad\u012bt\u0101ja Anto\u0146ina \u0145ena\u0161eva atbild uz \u017eurn\u0101listu jaut\u0101jumiem p\u0113c partijas tik\u0161an\u0101s ar Valsts prezidentu R\u012bgas pil\u012b,", "plan": [["encode", "macroman"], ["decode", "utf-8"]]}
+{"in": "Saeim\u0101 iev\u0113l\u0113t\u0101s partijas \"Progres\u012bvie\" l\u012bdzvad\u012bt\u0101ja Anto\u0146ina \u0145ena\u0161eva atbild uz \u017eurn\u0101listu jaut\u0101jumiem p\u0113c partijas tik\u0161an\u0101s ar Valsts prezidentu R\u012bgas pil\u012b,", "out": "Saeim\u0101 iev\u0113l\u0113t\u0101s partijas \"Progres\u012bvie\" l\u012bdzvad\u012bt\u0101ja Anto\u0146ina \u0145ena\u0161eva atbild uz \u017eurn\u0101listu jaut\u0101jumiem p\u0113c partijas tik\u0161an\u0101s ar Valsts prezidentu R\u012bgas pil\u012b,", "plan": []}
+{"in": "\u00c5 iaip \u00c4\u00c6domu, kaip \u00c4\u00c6sivaizduoji. Vis\u00c5\u00b3 pirma tam reikia laiko.", "out": "\u0160iaip \u012fdomu, kaip \u012fsivaizduoji. Vis\u0173 pirma tam reikia laiko.", "plan": [["encode", "sloppy-windows-1257"], ["transcode", "restore_byte_a0"], ["decode", "utf-8"]]}
+{"in": "\u0160iaip \u012fdomu, kaip \u012fsivaizduoji. Vis\u0173 pirma tam reikia laiko.", "out": "\u0160iaip \u012fdomu, kaip \u012fsivaizduoji. Vis\u0173 pirma tam reikia laiko.", "plan": []}
+{"in": "Lietuva pagr\u00c4\u017bstai gali paklausti: \u0139\u02ddinoma, kad ne.", "out": "Lietuva pagr\u012fstai gali paklausti: \u017dinoma, kad ne.", "plan": [["encode", "sloppy-windows-1250"], ["decode", "utf-8"]]}
+{"in": "Lietuva pagr\u012fstai gali paklausti: \u017dinoma, kad ne.", "out": "Lietuva pagr\u012fstai gali paklausti: \u017dinoma, kad ne.", "plan": []}
+{"in": "\u00d7\u2018\u00d7\u201d\u00d7\u2022\u00d7\u201c\u00d7\u00a2\u00d7\u201d", "out": "\u05d1\u05d4\u05d5\u05d3\u05e2\u05d4", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "\u05d1\u05d4\u05d5\u05d3\u05e2\u05d4", "out": "\u05d1\u05d4\u05d5\u05d3\u05e2\u05d4", "plan": []}
+{"in": "Ningbo\u00ef\u00bc\u0152China", "out": "Ningbo\uff0cChina", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "Ningbo,China", "out": "Ningbo,China", "plan": []}
+{"in": "\u00d7\u2018\u00d7\u201d\u00d7\u2022\u00d7\u201c\u00d7\u02d8\u00d7\u201d", "out": "\u05d1\u05d4\u05d5\u05d3\u05e2\u05d4", "plan": [["encode", "sloppy-windows-1250"], ["decode", "utf-8"]]}
+{"in": "\u25ca\u00eb\u25ca\u00ee\u25ca\u00ef\u25ca\u00ec\u25ca\u00a2\u25ca\u00ee", "out": "\u05d1\u05d4\u05d5\u05d3\u05e2\u05d4", "plan": [["encode", "macroman"], ["decode", "utf-8"]]}
+{"in": "\u00d7\u0090\u00d7\u0091\u00d7\u0091\u00d7\u0090", "out": "\u05d0\u05d1\u05d1\u05d0", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "\u05d0\u05d1\u05d1\u05d0", "out": "\u05d0\u05d1\u05d1\u05d0", "plan": []}
+{"in": "\u00d8\u00b1\u00d8\u00b3\u00d8\u00a7\u00d9\u201e\u00d8\u00a9", "out": "\u0631\u0633\u0627\u0644\u0629", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "\u0631\u0633\u0627\u0644\u0629", "out": "\u0631\u0633\u0627\u0644\u0629", "plan": []}
+{"in": "\u0158\u00b1\u0158\u0142\u0158\u00a7\u016e\u201e\u0158\u00a9", "out": "\u0631\u0633\u0627\u0644\u0629", "plan": [["encode", "sloppy-windows-1250"], ["decode", "utf-8"]]}
+{"in": "\u00ff\u00b1\u00ff\u2265\u00ff\u00df\u0178\u00d1\u00ff\u00a9", "out": "\u0631\u0633\u0627\u0644\u0629", "plan": [["encode", "macroman"], ["decode", "utf-8"]]}
+{"in": "(-1/2)! = \u221a\u03c0", "out": "(-1/2)! = \u221a\u03c0", "plan": []}
+{"in": "\u251c\u2524a\u253c\u2510a\u253c\u2510a\u253c\u2510a\u253c\u2510a", "out": "\u251c\u2524a\u253c\u2510a\u253c\u2510a\u253c\u2510a\u253c\u2510a", "plan": []}
+{"in": "I'm not such a fan of Charlotte Bront\u00eb\u2026\u201d", "out": "I'm not such a fan of Charlotte Bront\u00eb\u2026\u201d", "plan": []}
+{"in": "I'm not such a fan of Charlotte Bront\u00eb\u2026\"", "out": "I'm not such a fan of Charlotte Bront\u00eb\u2026\"", "plan": []}
+{"in": "AH\u00c5\u2122, the new sofa from IKEA", "out": "AH\u00c5\u2122, the new sofa from IKEA", "plan": []}
+{"in": "\u0412\u0406\u041a\u0406 is Ukrainian for WIKI", "out": "\u0412\u0406\u041a\u0406 is Ukrainian for WIKI", "plan": []}
+{"in": "These control characters \u001a are apparently intentional \u0081", "out": "These control characters \u001a are apparently intentional \u0081", "plan": [["transcode", "fix_c1_controls"]]}
+{"in": "These control characters  are apparently intentional \u0081", "out": "These control characters  are apparently intentional \u0081", "plan": [["transcode", "fix_c1_controls"]]}
+{"in": "Here's a control character: \u001a", "out": "Here's a control character: \u001a", "plan": []}
+{"in": "Here's a control character: ", "out": "Here's a control character: ", "plan": []}
+{"in": "a radius of 10 \u00c5\u2014", "out": "a radius of 10 \u00c5\u2014", "plan": []}
+{"in": "!YO S\u00c9\u00a1", "out": "!YO S\u00c9\u00a1", "plan": []}
+{"in": "<40\\% vs \u00e2\u0089\u00a540\\%", "out": "<40\\% vs \u226540\\%", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "<40\\% vs \u226540\\%", "out": "<40\\% vs \u226540\\%", "plan": []}
+{"in": "\u00e2\u0080\u009cmismatched quotes\u0085\u0094", "out": "\u201cmismatched quotes\u2026\u201d", "plan": [["apply", "decode_inconsistent_utf8"], ["transcode", "fix_c1_controls"]]}
+{"in": "\"mismatched quotes\u2026\"", "out": "\"mismatched quotes\u2026\"", "plan": []}
+{"in": "\u00e2\u20ac\u0153mismatched quotes\u00e2\u20ac\u00a6\u201d", "out": "\u201cmismatched quotes\u2026\u201d", "plan": [["apply", "decode_inconsistent_utf8"]]}
+{"in": "\u00e2\u20ac\u0153lossy decoding\u00e2\u20ac\ufffd", "out": "\u201clossy decoding\ufffd", "plan": [["encode", "sloppy-windows-1252"], ["transcode", "replace_lossy_sequences"], ["decode", "utf-8"]]}
+{"in": "\"lossy decoding\ufffd", "out": "\"lossy decoding\ufffd", "plan": []}
+{"in": "ao\u00c3\u00bbt", "out": "ao\u00fbt", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "ao\u00fbt", "out": "ao\u00fbt", "plan": []}
+{"in": "H\u00c3\u201dTEL", "out": "H\u00d4TEL", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "H\u00d4TEL", "out": "H\u00d4TEL", "plan": []}
+{"in": "C\u00c3\u2122IS", "out": "C\u00d9IS", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "C\u00d9IS", "out": "C\u00d9IS", "plan": []}
+{"in": "NICIODAT\u0102\u00a0", "out": "NICIODAT\u0102\u00a0", "plan": []}
+{"in": "There are a lot of \u00c3\u2019s in mojibake text", "out": "There are a lot of \u00c3\u2019s in mojibake text", "plan": []}
+{"in": "There are a lot of \u00c3's in mojibake text", "out": "There are a lot of \u00c3's in mojibake text", "plan": []}
+{"in": "NICIODAT\u0102\u2122", "out": "NICIODAT\u0102\u2122", "plan": []}
+{"in": "TRANSFORMATORI\u0172\u2122", "out": "TRANSFORMATORI\u0172\u2122", "plan": []}
+{"in": "H\u00c5\u00d8YA ER BL\u00c5\u00d8YD", "out": "H\u00c5\u00d8YA ER BL\u00c5\u00d8YD", "plan": []}
+{"in": "\u014c\u00aco", "out": "\u014c\u00aco", "plan": []}
+{"in": "MISUT\u00c2\u00a0AJIKKO", "out": "MISUT\u00a0AJIKKO", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "\u041f\u043e\u0437\u0434\u0440\u0430\u0432\u0402\u0430\u0432\u043e", "out": "\u041f\u043e\u0437\u0434\u0440\u0430\u0432\u0402\u0430\u0432\u043e", "plan": []}
+{"in": "O\u00c3\u2122 ET QUAND?", "out": "O\u00d9 ET QUAND?", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "O\u00d9 ET QUAND?", "out": "O\u00d9 ET QUAND?", "plan": []}
+{"in": "don\u00e2\u20ac\u2122t", "out": "don\u2019t", "plan": [["encode", "sloppy-windows-1252"], ["decode", "utf-8"]]}
+{"in": "caf\u00c3\u00a9", "out": "caf\u00e9", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "s\u00c3\u00b3", "out": "s\u00f3", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "\u00e2\u20ac\u0153quotes\u00e2\u20ac", "out": "\u201cquotes\u00e2\u20ac", "plan": [["apply", "decode_inconsistent_utf8"]]}
+{"in": "\u00c3\u00a1rbol", "out": "\u00e1rbol", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "\u00c3\u00baltimo", "out": "\u00faltimo", "plan": [["encode", "latin-1"], ["decode", "utf-8"]]}
+{"in": "LOUD NOISES", "out": "LOUD NOISES", "plan": []}
+{"in": "&lt;3", "out": "&lt;3", "plan": []}
+{"in": "hello world", "out": "hello world", "plan": []}
+{"in": "caf\u00e9", "out": "caf\u00e9", "plan": []}
+{"in": "\u041f\u0440\u0438\u0432\u0435\u0442 \u043c\u0438\u0440", "out": "\u041f\u0440\u0438\u0432\u0435\u0442 \u043c\u0438\u0440", "plan": []}
+{"in": "\u0393\u03b5\u03b9\u03ac \u03c3\u03bf\u03c5", "out": "\u0393\u03b5\u03b9\u03ac \u03c3\u03bf\u03c5", "plan": []}
+{"in": "\u3053\u3093\u306b\u3061\u306f", "out": "\u3053\u3093\u306b\u3061\u306f", "plan": []}
+{"in": "na\u00efve r\u00e9sum\u00e9", "out": "na\u00efve r\u00e9sum\u00e9", "plan": []}
+{"in": "\u201ccurly quotes\u201d", "out": "\u201ccurly quotes\u201d", "plan": []}
+{"in": "emoji \ud83d\ude00 ok", "out": "emoji \ud83d\ude00 ok", "plan": []}

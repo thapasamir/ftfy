@@ -70,6 +70,39 @@ for name, items in extra.items():
 for text in dict.fromkeys(texts):
     rows.append({"fn": "badness", "in": text, "n": badness.badness(text)})
 
+import ftfy  # noqa: E402
+
+enc_rows = []
+for text in dict.fromkeys(texts):
+    fixed, plan = ftfy.fix_encoding_and_explain(text)
+    enc_rows.append({"in": text, "out": fixed, "plan": [list(step) for step in plan]})
+with (root / "testdata" / "encoding.jsonl").open("w", encoding="utf-8") as f:
+    for r in enc_rows:
+        f.write(json.dumps(r, ensure_ascii=True) + "\n")
+
+byte_cases = [
+    b"voil\xc3 le travail",
+    b"\xc3 quele \xc3 quilo \xc3  x \xc3 s \xc3 casa",
+    b"\xc3 \xc3 \xc3 a",
+    b"caf\xc3 ",
+    b"\xe2 \x80\x9cquote\xe2\x80 ",
+    b"\xe2\x80 x \xf0 \x9f\x98\x8d \xf0\x9f \x98\x8d \xf0\x9f\x98 ",
+    b"plain ascii only",
+    b"\xe3 \x81\x82 \xe3\x81 ",
+    b"\xc2 \xce \xd0 \xd9 \xc5 ",
+    b"a\xe2\x80\x1a b\xc3\x1a c?\xc3? d\xc3?x",
+    b"\xed\xa0\x1a\xed\xb0\x80 \xf0\x9f\x1a\x8d",
+    b"\x1a\x1a x \xe2\x1a\x80 \xf0\x1a\x1a\x1a",
+    b"\xf0\x9f\x98? \xf0?\x98\x8d \xe2?\x80",
+]
+bytes_rows = []
+for b in byte_cases:
+    bytes_rows.append({"fn": "restore_byte_a0", "in": b.hex(), "out": fixes.restore_byte_a0(b).hex()})
+    bytes_rows.append({"fn": "replace_lossy_sequences", "in": b.hex(), "out": fixes.replace_lossy_sequences(b).hex()})
+with (root / "testdata" / "bytefix.jsonl").open("w", encoding="utf-8") as f:
+    for r in bytes_rows:
+        f.write(json.dumps(r) + "\n")
+
 out = root / "testdata" / "fixers.jsonl"
 with out.open("w", encoding="utf-8") as f:
     for r in rows:
