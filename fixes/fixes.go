@@ -6,6 +6,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
+	"github.com/samirthapa/ftfy-go/internal/bytefix"
 	"github.com/samirthapa/ftfy-go/internal/chardata"
 )
 
@@ -138,4 +139,12 @@ func mapRunes(s string, f func(rune) (string, bool)) string {
 	}
 	sb.WriteString(s[start:])
 	return sb.String()
+}
+
+func RestoreByteA0(b []byte) []byte {
+	return bytefix.RestoreByteA0(b)
+}
+
+func ReplaceLossySequences(b []byte) []byte {
+	return bytefix.ReplaceLossySequences(b)
 }
