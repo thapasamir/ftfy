@@ -1,4 +1,4 @@
-.PHONY: build test race lint fuzz bench generate reference parity
+.PHONY: build test race lint fuzz bench generate reference
 
 build:
 	go build -o bin/ftfy ./cmd/ftfy
@@ -13,7 +13,8 @@ lint:
 	golangci-lint run
 
 fuzz:
-	go test -fuzz=FuzzFixText -fuzztime=30s .
+	go test -run xxx -fuzz=FuzzFixText -fuzztime=30s .
+	go test -run xxx -fuzz=FuzzFixEncoding -fuzztime=30s .
 
 bench:
 	go test -bench=. -benchmem ./...
@@ -27,5 +28,3 @@ reference:
 	@test -n "$(FTFY_UPSTREAM)" || { echo "set FTFY_UPSTREAM to a python-ftfy checkout"; exit 1; }
 	.venv/bin/python scripts/gen_fixer_reference.py --upstream $(FTFY_UPSTREAM)
 
-parity:
-	FTFY_PARITY=1 go test -run TestParity .
