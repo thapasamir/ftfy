@@ -29,6 +29,9 @@ func UncurlQuotes(s string) string {
 
 func FixLatinLigatures(s string) string {
 	return mapRunes(s, func(r rune) (string, bool) {
+		if r < 0x80 {
+			return "", false
+		}
 		v, ok := chardata.Ligatures[r]
 		return v, ok
 	})

@@ -74,6 +74,9 @@ func fixSegment(text string, cfg Config, explain bool) (string, Plan) {
 			plan = append(plan, Step{Op: op, Arg: arg})
 		}
 	}
+	if plainASCII(text) {
+		return text, nil
+	}
 	opts := cfg.mojibakeOptions()
 
 	if !utf8.ValidString(text) {
@@ -137,4 +140,17 @@ func scrubInvalidUTF8(s string, pairSurrogates bool) string {
 		s = fixes.FixSurrogates(s)
 	}
 	return strings.ToValidUTF8(s, "\ufffd")
+}
+
+func plainASCII(s string) bool {
+	for i := 0; i < len(s); i++ {
+		c := s[i]
+		switch {
+		case c >= 0x20 && c < 0x7f && c != '&':
+		case c == '\t' || c == '\n' || c == '\f':
+		default:
+			return false
+		}
+	}
+	return true
 }
