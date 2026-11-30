@@ -2,6 +2,7 @@ package codecs
 
 import (
 	"bytes"
+	"errors"
 	"testing"
 
 	"github.com/samirthapa/ftfy-go/internal/chardata"
@@ -75,5 +76,32 @@ func TestEncodeUnencodable(t *testing.T) {
 func TestLookupUnknown(t *testing.T) {
 	if _, ok := Lookup("nope"); ok {
 		t.Error("Lookup(nope) should fail")
+	}
+}
+
+func TestLookupAliases(t *testing.T) {
+	for alias, want := range map[string]string{
+		"latin1":              "latin-1",
+		"ISO_8859-1":          "latin-1",
+		"sloppy_cp1252":       "sloppy-windows-1252",
+		"sloppy-cp1251":       "sloppy-windows-1251",
+		"mac-roman":           "macroman",
+		"Windows-1252":        "windows-1252",
+		"sloppy-windows-1250": "sloppy-windows-1250",
+	} {
+		cm, ok := Lookup(alias)
+		if !ok || cm.Name() != want {
+			t.Errorf("Lookup(%q) = %v, %v; want %s", alias, cm, ok, want)
+		}
+	}
+}
+
+func TestStrictWindows1252(t *testing.T) {
+	cm, _ := Lookup("windows-1252")
+	if _, err := cm.DecodeStrict([]byte{0x81}); !errors.Is(err, ErrUndefinedByte) {
+		t.Errorf("err = %v, want ErrUndefinedByte", err)
+	}
+	if got, err := cm.DecodeStrict([]byte{0x80, 'a'}); err != nil || got != "€a" {
+		t.Errorf("DecodeStrict = %q, %v", got, err)
 	}
 }

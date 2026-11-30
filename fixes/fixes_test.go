@@ -69,3 +69,12 @@ func TestFixSurrogates(t *testing.T) {
 		})
 	}
 }
+
+func TestByteFixWrappers(t *testing.T) {
+	if got := string(RestoreByteA0([]byte("voil\xc3 le"))); got != "voil\xc3\xa0 le" {
+		t.Errorf("RestoreByteA0 = %q", got)
+	}
+	if got := string(ReplaceLossySequences([]byte("a\xc3\x1ab"))); got != "a\xef\xbf\xbdb" {
+		t.Errorf("ReplaceLossySequences = %q", got)
+	}
+}

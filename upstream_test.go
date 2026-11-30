@@ -115,7 +115,7 @@ func TestByteOrderMark(t *testing.T) {
 }
 
 func TestControlChars(t *testing.T) {
-	text := "\ufeffSometimes, ￼bad ideas \x7f￺like these characters￻ ⁪get standardized.\r\n"
+	text := "\ufeffSometimes, \ufffcbad ideas \x7f\ufffalike these characters\ufffb \u206aget standardized.\r\n"
 	want := "Sometimes, bad ideas like these characters get standardized.\r\n"
 	if got := fixes.RemoveControlChars(text); got != want {
 		t.Errorf("got %q, want %q", got, want)
