@@ -1,3 +1,5 @@
+// Derived from ftfy/__init__.py in ftfy 6.3.1 (Apache-2.0).
+
 package ftfy
 
 import (
@@ -10,8 +12,10 @@ import (
 	"unicode/utf8"
 )
 
+// ErrInvalidUTF8 is returned by FixReader when its input is not valid UTF-8.
 var ErrInvalidUTF8 = errors.New("ftfy: input is not valid UTF-8")
 
+// FixReader fixes text from r and writes it to w, one segment at a time.
 func FixReader(r io.Reader, w io.Writer, cfg Config) error {
 	maxLen := cfg.MaxDecodeLength
 	if maxLen <= 0 {

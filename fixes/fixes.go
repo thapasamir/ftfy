@@ -1,3 +1,5 @@
+// Derived from ftfy/fixes.py in ftfy 6.3.1 (Apache-2.0).
+
 // Package fixes exposes each ftfy fixer as a standalone function.
 package fixes
 
@@ -23,10 +25,12 @@ var (
 	ansiRE = regexp.MustCompile("\x1b\\[[0-9;]*[a-zA-Z]")
 )
 
+// UncurlQuotes replaces curly quotation marks with straight ones.
 func UncurlQuotes(s string) string {
 	return singleQuoteReplacer.Replace(doubleQuoteReplacer.Replace(s))
 }
 
+// FixLatinLigatures splits ligatures of Latin letters, such as "ﬁ" into "fi".
 func FixLatinLigatures(s string) string {
 	return mapRunes(s, func(r rune) (string, bool) {
 		if r < 0x80 {
@@ -37,6 +41,7 @@ func FixLatinLigatures(s string) string {
 	})
 }
 
+// FixCharacterWidth replaces fullwidth and halfwidth forms with standard width.
 func FixCharacterWidth(s string) string {
 	return mapRunes(s, func(r rune) (string, bool) {
 		if r != 0x3000 && (r < 0xff01 || r > 0xffef) {
@@ -47,10 +52,12 @@ func FixCharacterWidth(s string) string {
 	})
 }
 
+// FixLineBreaks converts CRLF, CR, U+2028, U+2029 and U+0085 to "\n".
 func FixLineBreaks(s string) string {
 	return lineBreakReplacer.Replace(s)
 }
 
+// RemoveTerminalEscapes strips ANSI escape sequences.
 func RemoveTerminalEscapes(s string) string {
 	if !strings.Contains(s, "\x1b[") {
 		return s
@@ -58,6 +65,7 @@ func RemoveTerminalEscapes(s string) string {
 	return ansiRE.ReplaceAllString(s, "")
 }
 
+// RemoveControlChars removes control characters that are almost never intended.
 func RemoveControlChars(s string) string {
 	return strings.Map(func(r rune) rune {
 		if isControlChar(r) {
@@ -67,10 +75,12 @@ func RemoveControlChars(s string) string {
 	}, s)
 }
 
+// RemoveBOM removes leading byte order marks.
 func RemoveBOM(s string) string {
 	return strings.TrimLeft(s, string(rune(0xfeff)))
 }
 
+// FixC1Controls reads C1 control characters as their Windows-1252 meaning.
 func FixC1Controls(s string) string {
 	table := chardata.DecodeTables["sloppy-windows-1252"]
 	return strings.Map(func(r rune) rune {
@@ -81,6 +91,7 @@ func FixC1Controls(s string) string {
 	}, s)
 }
 
+// FixSurrogates joins surrogate pairs and replaces lone surrogates with U+FFFD.
 func FixSurrogates(s string) string {
 	if utf8.ValidString(s) {
 		return s
@@ -144,10 +155,12 @@ func mapRunes(s string, f func(rune) (string, bool)) string {
 	return sb.String()
 }
 
+// RestoreByteA0 puts back 0xA0 bytes that were replaced by plain spaces.
 func RestoreByteA0(b []byte) []byte {
 	return bytefix.RestoreByteA0(b)
 }
 
+// ReplaceLossySequences turns UTF-8 sequences with lost bytes into U+FFFD.
 func ReplaceLossySequences(b []byte) []byte {
 	return bytefix.ReplaceLossySequences(b)
 }

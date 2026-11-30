@@ -1,3 +1,5 @@
+// Derived from ftfy/__init__.py in ftfy 6.3.1 (Apache-2.0).
+
 package ftfy
 
 import (
@@ -6,6 +8,7 @@ import (
 	"github.com/samirthapa/ftfy-go/internal/mojibake"
 )
 
+// Normalization is a Unicode normalization form. None turns normalization off.
 type Normalization string
 
 const (
@@ -30,6 +33,7 @@ func (n Normalization) form() (norm.Form, bool) {
 	return 0, false
 }
 
+// Tristate is a setting that can be automatic, always on or always off.
 type Tristate int
 
 const (
@@ -38,6 +42,7 @@ const (
 	Never
 )
 
+// Config selects which fixes FixTextWith applies. Start from DefaultConfig.
 type Config struct {
 	UnescapeHTML           Tristate
 	RemoveTerminalEscapes  bool
@@ -56,6 +61,7 @@ type Config struct {
 	MaxDecodeLength        int
 }
 
+// DefaultConfig returns the settings FixText uses.
 func DefaultConfig() Config {
 	return Config{
 		UnescapeHTML:           Auto,

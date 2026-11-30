@@ -1,3 +1,5 @@
+// Derived from ftfy/fixes.py in ftfy 6.3.1 (Apache-2.0).
+
 package fixes
 
 import (
@@ -13,6 +15,7 @@ var (
 	numericRefRE = regexp.MustCompile(`&(#[0-9]+;?|#[xX][0-9a-fA-F]+;?)`)
 )
 
+// UnescapeHTML decodes unambiguous HTML entities, including some written in capitals.
 func UnescapeHTML(s string) string {
 	if !strings.Contains(s, "&") {
 		return s

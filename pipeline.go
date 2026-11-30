@@ -1,3 +1,5 @@
+// Derived from ftfy/__init__.py in ftfy 6.3.1 (Apache-2.0).
+
 package ftfy
 
 import (
@@ -25,10 +27,12 @@ var textFixers = []textFixer{
 	{"remove_control_chars", func(c Config) bool { return c.RemoveControlChars }, fixes.RemoveControlChars},
 }
 
+// FixText fixes mojibake and other broken Unicode using the default config.
 func FixText(s string) string {
 	return FixTextWith(s, DefaultConfig())
 }
 
+// FixTextWith is FixText with a custom config. Input is fixed line by line.
 func FixTextWith(s string, cfg Config) string {
 	maxLen := cfg.MaxDecodeLength
 	if maxLen <= 0 {
@@ -56,6 +60,7 @@ func FixTextWith(s string, cfg Config) string {
 	return sb.String()
 }
 
+// FixTextAndExplain fixes s as a single segment and returns the steps taken.
 func FixTextAndExplain(s string, cfg Config) (string, Plan) {
 	if cfg.UnescapeHTML == Auto && strings.Contains(s, "<") {
 		cfg.UnescapeHTML = Never
@@ -63,6 +68,7 @@ func FixTextAndExplain(s string, cfg Config) (string, Plan) {
 	return fixSegment(s, cfg, true)
 }
 
+// FixAndExplain is FixTextAndExplain with the default config.
 func FixAndExplain(s string) (string, Plan) {
 	return FixTextAndExplain(s, DefaultConfig())
 }

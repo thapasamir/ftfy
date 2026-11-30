@@ -1,3 +1,5 @@
+// Derived from ftfy/badness.py in ftfy 6.3.1 (Apache-2.0).
+
 package badness
 
 import (

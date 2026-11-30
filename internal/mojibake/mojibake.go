@@ -1,3 +1,5 @@
+// Derived from ftfy/__init__.py in ftfy 6.3.1 (Apache-2.0).
+
 package mojibake
 
 import (

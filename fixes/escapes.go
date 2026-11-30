@@ -1,3 +1,5 @@
+// Derived from ftfy/fixes.py in ftfy 6.3.1 (Apache-2.0).
+
 package fixes
 
 import (
@@ -13,6 +15,7 @@ var simpleEscapes = map[byte]string{
 	'f': "\f", 'n': "\n", 'r': "\r", 't': "\t", 'v': "\v",
 }
 
+// DecodeEscapes decodes backslash escapes such as \\x41 and \\u20a1.
 func DecodeEscapes(s string) string {
 	return escapeRE.ReplaceAllStringFunc(s, func(m string) string {
 		switch m[1] {
