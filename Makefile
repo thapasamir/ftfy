@@ -1,4 +1,4 @@
-.PHONY: build test race lint fuzz bench generate
+.PHONY: build test race lint fuzz bench generate reference parity
 
 build:
 	go build -o bin/ftfy ./cmd/ftfy
@@ -20,3 +20,9 @@ bench:
 
 generate:
 	go generate ./...
+
+reference:
+	.venv/bin/python scripts/gen_reference.py
+
+parity:
+	FTFY_PARITY=1 go test -run TestParity .
