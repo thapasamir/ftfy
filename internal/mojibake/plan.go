@@ -58,13 +58,15 @@ func ApplyPlan(text string, plan Plan) (string, error) {
 					return "", fmt.Errorf("%w: %s needs bytes", ErrBadPlan, step.Arg)
 				}
 				raw = bytefix.ReplaceLossySequences(raw)
-			case "decode_inconsistent_utf8", "unescape_html", "remove_terminal_escapes", "fix_c1_controls":
+			default:
+				fn, ok := textFixer(step.Arg)
+				if !ok {
+					return "", fmt.Errorf("%w: unknown function %q", ErrBadPlan, step.Arg)
+				}
 				if isBytes {
 					return "", fmt.Errorf("%w: %s needs text", ErrBadPlan, step.Arg)
 				}
-				str = applyTextFixer(step.Arg, str)
-			default:
-				return "", fmt.Errorf("%w: unknown function %q", ErrBadPlan, step.Arg)
+				str = fn(str)
 			}
 		default:
 			return "", fmt.Errorf("%w: unknown step %q", ErrBadPlan, step.Op)
@@ -76,15 +78,28 @@ func ApplyPlan(text string, plan Plan) (string, error) {
 	return str, nil
 }
 
-func applyTextFixer(name, s string) string {
+func textFixer(name string) (func(string) string, bool) {
 	switch name {
 	case "decode_inconsistent_utf8":
-		return DecodeInconsistentUTF8(s, DefaultOptions())
+		return func(s string) string { return DecodeInconsistentUTF8(s, DefaultOptions()) }, true
 	case "unescape_html":
-		return fixes.UnescapeHTML(s)
+		return fixes.UnescapeHTML, true
 	case "remove_terminal_escapes":
-		return fixes.RemoveTerminalEscapes(s)
-	default:
-		return fixes.FixC1Controls(s)
+		return fixes.RemoveTerminalEscapes, true
+	case "fix_c1_controls":
+		return fixes.FixC1Controls, true
+	case "fix_latin_ligatures":
+		return fixes.FixLatinLigatures, true
+	case "fix_character_width":
+		return fixes.FixCharacterWidth, true
+	case "uncurl_quotes":
+		return fixes.UncurlQuotes, true
+	case "fix_line_breaks":
+		return fixes.FixLineBreaks, true
+	case "fix_surrogates":
+		return fixes.FixSurrogates, true
+	case "remove_control_chars":
+		return fixes.RemoveControlChars, true
 	}
+	return nil, false
 }

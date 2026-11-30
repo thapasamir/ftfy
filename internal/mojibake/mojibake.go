@@ -18,6 +18,8 @@ type Step struct {
 	Arg string
 }
 
+func (s Step) String() string { return s.Op + " " + s.Arg }
+
 type Plan []Step
 
 type Options struct {
