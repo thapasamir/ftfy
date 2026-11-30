@@ -14,7 +14,7 @@ func TestAgainstPython(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	defer f.Close()
+	defer func() { _ = f.Close() }()
 
 	fns := map[string]func([]byte) []byte{
 		"restore_byte_a0":         RestoreByteA0,

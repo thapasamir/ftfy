@@ -1,3 +1,4 @@
+// Package mojibake finds and repairs text that was decoded in the wrong encoding.
 package mojibake
 
 import (

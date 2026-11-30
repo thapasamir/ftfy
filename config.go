@@ -9,6 +9,7 @@ import (
 // Normalization is a Unicode normalization form. None turns normalization off.
 type Normalization string
 
+// Supported normalization forms.
 const (
 	NFC  Normalization = "NFC"
 	NFKC Normalization = "NFKC"
@@ -34,6 +35,7 @@ func (n Normalization) form() (norm.Form, bool) {
 // Tristate is a setting that can be automatic, always on or always off.
 type Tristate int
 
+// Values for Tristate settings.
 const (
 	Auto Tristate = iota
 	Always

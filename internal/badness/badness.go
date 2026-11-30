@@ -1,3 +1,4 @@
+// Package badness scores how much a piece of text looks like mojibake.
 package badness
 
 import (

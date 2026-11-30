@@ -1,3 +1,4 @@
+// Package bytefix repairs byte sequences that were altered before decoding.
 package bytefix
 
 import "bytes"

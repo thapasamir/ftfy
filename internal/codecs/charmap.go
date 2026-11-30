@@ -1,3 +1,4 @@
+// Package codecs decodes single-byte encodings and UTF-8 variants.
 package codecs
 
 import (
