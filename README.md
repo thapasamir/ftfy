@@ -143,7 +143,7 @@ There is no global mutable state, so it is safe to call from many goroutines.
 
 Output is compared with Python ftfy 6.3.1 on all of its own test cases, about 3,000 generated mojibake samples in many languages, and several hundred hand-picked inputs across different settings. Clean text in many languages and scripts must come out unchanged. Fuzz targets check that the output is valid UTF-8 and stable.
 
-The known differences are listed in [DEVIATIONS.md](DEVIATIONS.md).
+The known differences are listed in [DEVIATIONS.md](docs/DEVIATIONS.md).
 
 ## Development
 

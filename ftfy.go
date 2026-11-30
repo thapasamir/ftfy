@@ -1,6 +1,9 @@
 package ftfy
 
-import "github.com/thapasamir/ftfy/internal/mojibake"
+import (
+	"github.com/thapasamir/ftfy/internal/badness"
+	"github.com/thapasamir/ftfy/internal/mojibake"
+)
 
 // Step is one action in a Plan: an encode, decode, transcode, apply or normalize.
 type Step = mojibake.Step
@@ -21,4 +24,14 @@ func FixEncodingAndExplain(s string) (string, Plan) {
 // ApplyPlan replays a plan from FixAndExplain on other text.
 func ApplyPlan(s string, plan Plan) (string, error) {
 	return mojibake.ApplyPlan(s, plan)
+}
+
+// Badness counts the unlikely character sequences in s. Zero means it looks clean.
+func Badness(s string) int {
+	return badness.Count(s)
+}
+
+// IsBad reports whether s looks like it contains mojibake.
+func IsBad(s string) bool {
+	return badness.IsBad(s)
 }
