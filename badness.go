@@ -1,6 +1,6 @@
 package ftfy
 
-import "github.com/samirthapa/ftfy-go/internal/badness"
+import "github.com/thapasamir/ftfy/internal/badness"
 
 // Badness counts the unlikely character sequences in s. Zero means it looks clean.
 func Badness(s string) int {

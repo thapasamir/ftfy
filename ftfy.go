@@ -1,6 +1,6 @@
 package ftfy
 
-import "github.com/samirthapa/ftfy-go/internal/mojibake"
+import "github.com/thapasamir/ftfy/internal/mojibake"
 
 // Step is one action in a Plan: an encode, decode, transcode, apply or normalize.
 type Step = mojibake.Step

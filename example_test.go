@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	ftfy "github.com/samirthapa/ftfy-go"
+	"github.com/thapasamir/ftfy"
 )
 
 func ExampleFixText() {

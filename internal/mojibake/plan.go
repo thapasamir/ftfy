@@ -6,9 +6,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/samirthapa/ftfy-go/fixes"
-	"github.com/samirthapa/ftfy-go/internal/bytefix"
-	"github.com/samirthapa/ftfy-go/internal/codecs"
+	"github.com/thapasamir/ftfy/fixes"
+	"github.com/thapasamir/ftfy/internal/bytefix"
+	"github.com/thapasamir/ftfy/internal/codecs"
 )
 
 var ErrBadPlan = errors.New("invalid plan")

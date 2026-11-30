@@ -5,7 +5,7 @@ package ftfy
 import (
 	"golang.org/x/text/unicode/norm"
 
-	"github.com/samirthapa/ftfy-go/internal/mojibake"
+	"github.com/thapasamir/ftfy/internal/mojibake"
 )
 
 // Normalization is a Unicode normalization form. None turns normalization off.

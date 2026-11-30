@@ -8,7 +8,7 @@ import (
 	"testing"
 	"unicode/utf8"
 
-	"github.com/samirthapa/ftfy-go/fixes"
+	"github.com/thapasamir/ftfy/fixes"
 )
 
 type upstreamCase struct {

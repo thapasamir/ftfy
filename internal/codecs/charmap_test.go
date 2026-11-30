@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/samirthapa/ftfy-go/internal/chardata"
+	"github.com/thapasamir/ftfy/internal/chardata"
 )
 
 func TestRoundTripAllBytes(t *testing.T) {

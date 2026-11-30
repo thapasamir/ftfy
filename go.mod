@@ -1,4 +1,4 @@
-module github.com/samirthapa/ftfy-go
+module github.com/thapasamir/ftfy
 
 go 1.22
 

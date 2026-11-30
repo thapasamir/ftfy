@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/samirthapa/ftfy-go/internal/chardata"
+	"github.com/thapasamir/ftfy/internal/chardata"
 )
 
 type Charmap struct {

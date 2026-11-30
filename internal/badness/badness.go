@@ -8,7 +8,7 @@ import (
 	"sync"
 	"unicode/utf8"
 
-	"github.com/samirthapa/ftfy-go/internal/chardata"
+	"github.com/thapasamir/ftfy/internal/chardata"
 )
 
 const wildLimit = 4096

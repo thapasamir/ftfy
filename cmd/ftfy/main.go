@@ -13,8 +13,8 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	ftfy "github.com/samirthapa/ftfy-go"
-	"github.com/samirthapa/ftfy-go/internal/codecs"
+	"github.com/thapasamir/ftfy"
+	"github.com/thapasamir/ftfy/internal/codecs"
 )
 
 const usage = `usage: ftfy [flags] [file]

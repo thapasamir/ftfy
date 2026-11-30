@@ -6,8 +6,8 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/samirthapa/ftfy-go/fixes"
-	"github.com/samirthapa/ftfy-go/internal/mojibake"
+	"github.com/thapasamir/ftfy/fixes"
+	"github.com/thapasamir/ftfy/internal/mojibake"
 )
 
 type textFixer struct {

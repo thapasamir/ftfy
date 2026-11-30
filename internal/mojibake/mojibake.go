@@ -8,11 +8,11 @@ import (
 	"sync"
 	"unicode/utf8"
 
-	"github.com/samirthapa/ftfy-go/fixes"
-	"github.com/samirthapa/ftfy-go/internal/badness"
-	"github.com/samirthapa/ftfy-go/internal/bytefix"
-	"github.com/samirthapa/ftfy-go/internal/chardata"
-	"github.com/samirthapa/ftfy-go/internal/codecs"
+	"github.com/thapasamir/ftfy/fixes"
+	"github.com/thapasamir/ftfy/internal/badness"
+	"github.com/thapasamir/ftfy/internal/bytefix"
+	"github.com/thapasamir/ftfy/internal/chardata"
+	"github.com/thapasamir/ftfy/internal/codecs"
 )
 
 type Step struct {
