@@ -1,10 +1,16 @@
-# ftfy
+<p align="center">
+  <img src="docs/gopher.svg" alt="ftfy gopher" width="180">
+</p>
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/thapasamir/ftfy.svg)](https://pkg.go.dev/github.com/thapasamir/ftfy)
-[![CI](https://github.com/thapasamir/ftfy/actions/workflows/ci.yml/badge.svg)](https://github.com/thapasamir/ftfy/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+<h1 align="center">ftfy</h1>
 
-Fixes broken Unicode text in Go. One call turns `donâ€™t` back into `don't`.
+<p align="center">
+  [![Go Reference](https://pkg.go.dev/badge/github.com/thapasamir/ftfy.svg)](https://pkg.go.dev/github.com/thapasamir/ftfy)
+  [![CI](https://github.com/thapasamir/ftfy/actions/workflows/ci.yml/badge.svg)](https://github.com/thapasamir/ftfy/actions/workflows/ci.yml)
+  [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+</p>
+
+<p align="center">Fixes broken Unicode text in Go. One call turns <code>donâ€™t</code> back into <code>don't</code>.</p>
 
 ```go
 fmt.Println(ftfy.FixText("âœ” No problems"))
@@ -165,4 +171,4 @@ make reference FTFY_UPSTREAM=/path/to/python-ftfy
 
 ## License
 
-Apache 2.0, see [LICENSE](LICENSE). Based on [ftfy](https://github.com/rspeer/python-ftfy) by Robyn Speer, see [NOTICE](NOTICE).
+Apache 2.0, see [LICENSE](LICENSE). Based on [ftfy](https://github.com/rspeer/python-ftfy) by Robyn Speer, see [NOTICE](NOTICE). Gopher artwork by [Egon Elbre](https://github.com/egonelbre/gophers), CC0.
