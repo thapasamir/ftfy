@@ -5,9 +5,9 @@
 <h1 align="center">ftfy</h1>
 
 <p align="center">
-  [![Go Reference](https://pkg.go.dev/badge/github.com/thapasamir/ftfy.svg)](https://pkg.go.dev/github.com/thapasamir/ftfy)
-  [![CI](https://github.com/thapasamir/ftfy/actions/workflows/ci.yml/badge.svg)](https://github.com/thapasamir/ftfy/actions/workflows/ci.yml)
-  [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+  <a href="https://pkg.go.dev/github.com/thapasamir/ftfy"><img src="https://pkg.go.dev/badge/github.com/thapasamir/ftfy.svg" alt="Go Reference"></a>
+  <a href="https://github.com/thapasamir/ftfy/actions/workflows/ci.yml"><img src="https://github.com/thapasamir/ftfy/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue.svg" alt="License"></a>
 </p>
 
 <p align="center">Fixes broken Unicode text in Go. One call turns <code>donâ€™t</code> back into <code>don't</code>.</p>
